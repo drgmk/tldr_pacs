@@ -1,8 +1,6 @@
-# Herschel PACS PSF-fitting catalogue (`hdbpy`)
+# Herschel PACS PSF-fitting catalogue (`tldr_pacs`)
 
-Pipeline and analysis for the PACS PSF-fitting catalogue (project `tldr`). The
-paper structure and open decisions live in `paper_plan.md`; the build/debug
-history and changelog in `history.md`.
+Pipeline and analysis for the PACS PSF-fitting catalogue.
 
 Herschel Docs: https://www.cosmos.esa.int/web/herschel/legacy-documentation
 
@@ -31,24 +29,14 @@ hdbpy/
 │   ├── herscheldb.sqlite         [ROOT] science DB: fits, review, classifications +
 │   │                             external-catalogue caches. Per-table origins below.
 │   ├── comparisons.sqlite        [made: match_hppsc_to_psf.py; match_hppsc_v2_to_psf.py;
-│   │                             match_gaspar_to_psf.py; match_hppsc_simbad.py]  S6 comparison tables
-│   ├── external/                 third-party catalogues
-│   │   ├── vizier.sqlite                  [made: cache_vizier.py] all VizieR reference
-│   │   │                                    catalogues (one table per catalogue/band):
-│   │   │                                    HPPSC v1 (VIII/106), HPPSC v2 (J/A+A/688/A203),
-│   │   │                                    Rieke (J/ApJ/620/1010), Engelbracht (J/PASP/119/994),
-│   │   │                                    Gáspár (J/ApJ/768/25)
-│   │   ├── debris-fulldepth_*.sql         [INPUT] DEBRIS survey final-results dump
-│   │   ├── tableA1.pdf                    [INPUT] Sibthorpe+2018 Table A1 (column/value check)
-│   │   ├── debris_fulldepth.sqlite        [made: ingest_debris_fulldepth.py]
-│   │   ├── debris_psffitting_current.sql  [INPUT] raw DEBRIS per-obs PSF-fitting table dump
-│   │   └── debris_psffitting.sqlite       [made: ingest_debris_psffitting.py]
+│   │                             match_gaspar_to_psf.py; match_hppsc_simbad.py]
+│   ├── external/                 third-party catalogues, omitted due to large size
 │   └── validation/
 │       ├── errtest_bg.sqlite             [made: run_error_test.py … (FITS)]  see below
 │       ├── errtest_fixed_bg.sqlite       [made: run_error_test.py … (FITS)]
 │       ├── errtest_levels_all.sqlite     [made: run_error_test.py … (FITS)]
 │       └── herscheldb_idltest.sqlite     [made: build_idltest_db.py (+run_psf_pipeline
-│                                         variants; FITS)]  Appendix-A IDL comparison
+│                                         variants; FITS)]  IDL comparison (idl_comparison.ipynb)
 ├── products/                     final catalogues (git-shipped)
 │   ├── tldr_pacs.{csv,sql}                [made: export_merged_catalog.py]  merged, 1/source/band
 │   └── tldr_pacs_all_sources.{csv,sql}    [made: export_psffitting_python.py]  full per-fit

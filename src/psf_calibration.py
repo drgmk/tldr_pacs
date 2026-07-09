@@ -12,9 +12,9 @@ they are re-exported here for back-compat so existing
 The PSF fit reports ``flux_uncorrected`` (Jy) on its own scale; aperture
 photometry reports ``apflux_corrected`` (Jy) already on the EEF-corrected
 aperture scale. To put everything on one scale we multiply PSF fluxes by the
-adopted per-band factor (``PSF_APER_CORRECTION``), derived in S4
-(``psf_aperture_scaling``) and cross-checked by the empty-field slope in
-``ideal_uncertainties``.
+adopted per-band factor (``PSF_APER_CORRECTION``), derived in the
+``psf_aperture_scaling`` notebook and cross-checked by the empty-field slope in
+the ``ideal_uncertainties`` notebook.
 """
 
 from __future__ import annotations

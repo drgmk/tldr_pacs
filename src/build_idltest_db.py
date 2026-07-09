@@ -1,7 +1,7 @@
 #!/usr/bin/env python
-"""Assemble the Appendix-A IDL-comparison database, ``herscheldb_idltest.sqlite``.
+"""Assemble the IDL-comparison database, ``herscheldb_idltest.sqlite``.
 
-This validation DB is the *only* thing the A.1 notebook (``idl_comparison.ipynb``)
+This validation DB is the *only* thing the ``idl_comparison.ipynb`` notebook
 and ``idl_assumption_comparison.py`` read. It is a small, self-contained snapshot
 holding five tables -- three Python fit variants, the IDL reference fits, and the
 per-source classifications -- so the Python-vs-IDL flux/position comparison is

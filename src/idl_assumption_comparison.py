@@ -1,5 +1,5 @@
-"""Does the Python↔IDL flux offset (Appendix A.1, ~2-3% low) come from the
-background subtraction or from the PSF model?
+"""Does the Python↔IDL flux offset (~2-3% low, per `idl_comparison.ipynb`) come
+from the background subtraction or from the PSF model?
 
 Repeats the `idl_comparison.ipynb` flux statistic, but for three Python variants
 against the same `psffitting_IDL`, all in databases/validation/herscheldb_idltest.sqlite:
