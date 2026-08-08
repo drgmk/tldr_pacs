@@ -11,13 +11,14 @@ PSF fits + classifications, produced by `run_psf_pipeline` then curated in the
 fitinspector). A handful of **external/static inputs** are downloaded or supplied
 once. **Everything else is generated** from those by a named script or notebook.
 
-Legend: **[ROOT]** human-in-the-loop source · **[INPUT]** external/static, kept
+Legend: **[ROOT]** by-hand source · **[INPUT]** external/static, kept
 as-is (not generated here) · **[made: …]** regenerable, run the given command ·
 **[lib]** imported code, produces nothing on its own · **[local-only]** kept
 locally but excluded from the public repo (see `.gitignore`).
 
 ```
-hdbpy/
+tldr_pacs/
+├── archive/                      [local-only] history etc.
 ├── src/                          Python modules, flat (library + CLI). Table below.
 ├── notebooks/                    analysis/paper notebooks; each writes paper/figures/*.
 │                                 [made: python src/run_notebooks.py notebooks/*.ipynb]
@@ -30,16 +31,18 @@ hdbpy/
 │   │                             external-catalogue caches. Per-table origins below.
 │   ├── comparisons.sqlite        [made: match_hppsc_to_psf.py; match_hppsc_v2_to_psf.py;
 │   │                             match_gaspar_to_psf.py; match_hppsc_simbad.py]
-│   ├── external/                 third-party catalogues, omitted due to large size
+│   ├── external/                 [local-only] third-party catalogues, omitted due to large size
 │   └── validation/
 │       ├── errtest_bg.sqlite             [made: run_error_test.py … (FITS)]  see below
 │       ├── errtest_fixed_bg.sqlite       [made: run_error_test.py … (FITS)]
 │       ├── errtest_levels_all.sqlite     [made: run_error_test.py … (FITS)]
 │       └── herscheldb_idltest.sqlite     [made: build_idltest_db.py (+run_psf_pipeline
 │                                         variants; FITS)]  IDL comparison (idl_comparison.ipynb)
+├── paper/                        [local-only] paper writing and figures
 ├── products/                     final catalogues (git-shipped)
 │   ├── tldr_pacs.{csv,sql}                [made: export_merged_catalog.py]  merged, 1/source/band
-│   └── tldr_pacs_all_sources.{csv,sql}    [made: export_psffitting_python.py]  full per-fit
+│   ├── tldr_pacs_all_sources.{csv,sql}    [made: export_psffitting_python.py]  full per-fit
+│   └── tldr_pacs_simbad_ids.{csv,sql}     [made: export_simbad_id_lookup.py]  Simbad-ID lookup
 └── conftest.py                   For pytest
 ```
 
@@ -61,7 +64,8 @@ Artifact-producing entry points (CLI; run by file path):
 | `ingest_debris_fulldepth.py` | `external/debris_fulldepth.sqlite` from the DEBRIS final-results dump. |
 | `ingest_debris_psffitting.py` | `external/debris_psffitting.sqlite` from the raw DEBRIS per-obs PSF-fitting dump (uncorrected PSF + aperture flux; `--verify` checks vs full-depth). |
 | `match_hppsc_to_psf.py`, `match_hppsc_v2_to_psf.py`, `match_gaspar_to_psf.py`, `match_hppsc_simbad.py` | tables in `comparisons.sqlite` (`match_hppsc_v2` is positional, not ObsId-restricted). |
-| `export_merged_catalog.py`, `export_psffitting_python.py` | `products/tldr_pacs*.{csv,sql}`. |
+| `export_merged_catalog.py`, `export_psffitting_python.py` | `products/tldr_pacs.{csv,sql}` and `products/tldr_pacs_all_sources.{csv,sql}`. |
+| `export_simbad_id_lookup.py` | `products/tldr_pacs_simbad_ids.{csv,sql}` — one row per `(tldr_pacs_name, simbad_id)` alias, built from the public merged source list and Simbad TAP `ident` aliases. |
 | `run_error_test.py` | `validation/errtest*.sqlite` (FITS). `--map-product {hpf,jsmap}` + `--background {crop,annulus,none}` + `--no-fit-dc` run the blank-field test for a given product/background (point `--output-dir` at that run's fitstates); the DC term is fit by default as the pipeline does. |
 | `build_idltest_db.py` | assembles `validation/herscheldb_idltest.sqlite`. |
 | `convert_to_sqlite.py` | imports the legacy MySQL dump → `AllFits`, `programs`, … |
@@ -96,6 +100,7 @@ model photosphere fluxes, per band (an absolute-scale / PSF_APER_CORRECTION chec
   python src/regenerate_products.py              # re-render diagnostic PDFs from pickles (no re-fit)
   python src/export_merged_catalog.py            # writes products/tldr_pacs.*
   python src/export_psffitting_python.py         # writes products/tldr_pacs_all_sources.*
+  python src/export_simbad_id_lookup.py          # writes products/tldr_pacs_simbad_ids.* (network: Simbad TAP)
   python src/cache_vizier.py                     # rebuild the VizieR reference cache
   python src/run_notebooks.py notebooks/*.ipynb  # execute the notebook series
   ```
@@ -117,6 +122,33 @@ model photosphere fluxes, per band (an absolute-scale / PSF_APER_CORRECTION chec
   under `databases/`.
 - **Archived scripts** — run with `src/` on the path, e.g.
   `PYTHONPATH=src python archive/idl_import/prepare_herschel_db.py`.
+
+### Catalogue products
+
+`products/tldr_pacs.{csv,sql}` is the primary public catalogue: one merged,
+adopted flux per `(Simbad source, wavelength)` for the focus sample
+(`classification_flag` 1 and 3 by default). `products/tldr_pacs_all_sources.*`
+is the complete per-fit table: one row per `(obsid, fitted-source name,
+wavelength)`, including unvetted/background sources and repeats.
+
+`products/tldr_pacs_simbad_ids.{csv,sql}` is an identifier lookup table for the
+primary public catalogue. It has one row per alias returned by Simbad for a
+published TLDR PACS source:
+
+| Column | Meaning |
+|--------|---------|
+| `tldr_pacs_name` | The source key used in `tldr_pacs.simbad_name`. |
+| `simbad_main_id` | Simbad's current main identifier for the object. |
+| `simbad_id` | One Simbad identifier/alias associated with that same object. |
+| `is_tldr_pacs_name` | 1 when `simbad_id` is exactly the TLDR PACS source name. |
+| `is_main_id` | 1 when `simbad_id` is Simbad's current main identifier. |
+
+The lookup exporter builds its source list with the same merge logic as
+`export_merged_catalog.py`, then refreshes aliases with batched Simbad TAP
+queries against the `ident` table. This means names such as HD, HIP, Gaia, 2MASS,
+WISE, TIC, and other Simbad cross-identifiers can be joined back to the TLDR PACS
+source. Use `--tap never` only for offline testing; the local `simbad_sources`
+cache is sparse for aliases and gives a much less complete lookup.
 
 ### Rebuild order (from `herscheldb.sqlite`)
 
@@ -143,7 +175,9 @@ consumes the outputs of 1–5. Run from the repo root in the `herschel-psf` env.
    `match_hppsc_to_psf.py`, `match_hppsc_v2_to_psf.py`, `match_gaspar_to_psf.py`,
    `match_hppsc_simbad.py`.
 4. **Products** (→ `products/`): `export_merged_catalog.py --format both`,
-   `export_psffitting_python.py --format both`.
+   `export_psffitting_python.py --format both`, and
+   `export_simbad_id_lookup.py --format both` (network: Simbad TAP unless
+   `--tap never` is used for a cache-only, less-complete lookup).
 5. **Heavy — needs the FITS archive:** `run_psf_pipeline.py` (variants) writes
    `tldr_pacs_jsmap_annulus_dc` by default (JScanam map + annulus + DC, after
    `catalog_alt_maps.py`); other variants via `--map-product`/`--background`/
