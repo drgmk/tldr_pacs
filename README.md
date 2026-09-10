@@ -52,13 +52,13 @@ Artifact-producing entry points (CLI; run by file path):
 
 | Module | Produces |
 |--------|----------|
-| `run_psf_pipeline.py` | Fits → the concrete `tldr_pacs_*` table for the config + a per-fit pickle/PDF tree written to a folder **mirroring that table name** (both auto-derived; `--results-table`/`--output` override). `--map-product {hpf,jsmap}` (default `jsmap`, the JScanam maps; needs `alt_maps`). The beam set defaults to match the map (`--beams {jsmap,hpf,uni}` overrides: each reduction has its own repo beam from `build_beams.py`). |
+| `run_psf_pipeline.py` | Fits → the concrete `tldr_pacs_*` table for the config + a per-fit pickle/PDF tree written to a folder **mirroring that table name** (both auto-derived; `--results-table`/`--output` override). `--map-product {hpf,jsmap}` (default `jsmap`, the JScanam maps; needs `alt_maps`). The beam set defaults to match the map (`--beams {jsmap,hpf,uni}` overrides: each reduction has its own repo beam from `build_beams.py`). Use `--all --missing-only` after new downloads to fit only AllFits map groups with no rows yet in the selected result table. |
 | `build_beams.py` | `data/beams/{jsmap,hpf,uni}_beam_{70,100,160}.fits` — empirical PACS beams, one per reduction, co-added from α Tau + α Boo calibrator maps of that reduction (de-rotated to a common scan frame). `jsmap` is the default the fitter uses. `--product`/`--wav` subset; `--figure` writes a construction figure per product. All beams (+ the empirical SPIRE models) now live in `data/beams`, so no external template dir (`PSF_DIR`) is needed. |
 | `catalog_alt_maps.py` | `alt_maps` — JScanam sibling-map paths per (obsid, wav), found on disk from the HSA tars `download.py` already extracted. |
 | `select_map_product.py` | Points the `psffitting_python` **view** at any selectable table (`--product`/`--status`): base `hpf`/`jsmap` or the DC variants `hpf-annulus-dc`/`jsmap-annulus-dc`. Everything reading the view follows (incl. `mips24_calibration`). Migrates the legacy table to the HPF base on first run. |
 | `fit_inspector.py` | Interactive review → `psf_offset`/`psf_ap`/`psf_extra`, classification & review flags. |
 | `regenerate_products.py` | Re-renders per-fit diagnostic PDFs from pickles (no re-fit). |
-| `cache_external_catalogs.py` | `simbad_sources`, `tycho2_sources`, `external_catalog_queries`, `psf_source_simbad` (per-field cone-search caches in the main DB for confusion flags — not bulk reference tables). |
+| `cache_external_catalogs.py` | `simbad_sources`, `tycho2_sources`, `external_catalog_queries`, plus a post-cache sync of fitted sources into `psf_source_simbad` (per-field cone-search caches in the main DB for confusion flags — not bulk reference tables). The `psf_source_simbad` sync defaults to the current `psffitting_python` view; use `--results-table` to target a concrete fit table, `--sync-only` to repair matches from the existing cache without network queries, or `--no-sync-psf-source-simbad` to disable it. |
 | `cache_vizier.py` | `external/vizier.sqlite` — every VizieR reference catalogue in one DB: HPPSC v1 (`VIII/106`) `HPPSC_0*_v1`, HPPSC v2 (`J/A+A/688/A203`) `HPPSC_0*_v2`, Rieke `rieke05`, Engelbracht `engelbracht_table5/7`, Gáspár `gaspar_debris_dunes`. `--only <cat>` rebuilds one. |
 | `ingest_sed_results.py` | `psf_sed_summary` from `paper/tldr_pacs.xml`. |
 | `ingest_debris_fulldepth.py` | `external/debris_fulldepth.sqlite` from the DEBRIS final-results dump. |
@@ -163,7 +163,8 @@ consumes the outputs of 1–5. Run from the repo root in the `herschel-psf` env.
    directly in `herscheldb.sqlite` (creates it if missing). Not part of a normal
    rebuild — `AllFits` already lives in the science DB.
 1. **Network caches:** `cache_external_catalogs.py --all --footprint`
-   (Simbad/Tycho-2 → `herscheldb.sqlite`, per-field confusion caches) and
+   (Simbad/Tycho-2 → `herscheldb.sqlite`, per-field confusion caches, then
+   fitted-source cross-matches → `psf_source_simbad`) and
    `cache_vizier.py` (every VizieR reference catalogue → `external/vizier.sqlite`).
    All hit the network; run a full `--all` catalogue rebuild against a scratch
    copy, not the root DB. See "Rebuilding the external VizieR cache" below.
@@ -294,7 +295,7 @@ fitinspector:
 | `psf_extra` | Manually added extra (`…Xn`) sources — set in the fitinspector. |
 | `psf_source_classification` | Classification flags — curated in the fitinspector (originally seeded from the legacy `DD_classification`, now dropped). |
 | `psf_observation_review` | Cirrus / confusion / large-offset flags — curated in the fitinspector (same lineage). |
-| `psf_source_simbad` | Simbad cross-match of fitted sources (`cache_external_catalogs.py`). |
+| `psf_source_simbad` | Simbad cross-match of fitted sources. `cache_external_catalogs.py` inserts missing rows and refreshes blank automatic matches from the local `simbad_sources` cache after each `--all`/`--obsid` run; `cache_external_catalogs.py --sync-only` does the same sync without catalogue queries. Use `--overwrite-psf-source-simbad` only when deliberately replacing existing matches. |
 | `psf_sed_summary` | Per-source SED-fit summary. `python src/ingest_sed_results.py` (from `paper/tldr_pacs.xml`, the sdb SED-fit output). |
 | `simbad_sources`, `tycho2_sources`, `external_catalog_queries` | External-catalogue caches: `python src/cache_external_catalogs.py --all --footprint` (Simbad + Tycho-2, one per-ObsID footprint region each). |
 | `AllFits` | Fit-input registry (map files + FITS-header metadata). Populated by `download.py` (HSA query → downloads maps → writes rows directly to SQLite). Historically imported from the legacy DB by `convert_to_sqlite.py` (`archive/idl_import/herscheldb_2026-05-09.sql`). |

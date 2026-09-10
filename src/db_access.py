@@ -61,6 +61,7 @@ PSF_VARIANT_TABLES = {
     'hpf-annulus-dc': psf_results_table_for_product('hpf', 'annulus', True),
     'jsmap-annulus-dc': psf_results_table_for_product('jsmap', 'annulus', True),
 }
+PSF_ADOPTED_RESULTS_TABLE = psf_results_table_for_product('jsmap', 'annulus', True)
 # Everything the psffitting_python view may be pointed at (select_map_product).
 PSF_SELECTABLE_TABLES = {**PSF_PRODUCT_TABLES, **PSF_VARIANT_TABLES}
 
@@ -297,15 +298,17 @@ class HerschelDB:
 
         generic_psf_fitting_hsa.pro builds this from AllFits, not from the
         resolved-modelling pacs_model_batch_input table.  It selects map files
-        whose names look like HSA products, groups by the literal AllFits.obsid
-        value, and uses the first ObsID when that value is a comma-separated
-        pair such as "1342186612,1342186613".
+        whose names look like HSA products, including downloaded photProject,
+        HPF, and JScanam maps.  It groups by the literal AllFits.obsid value and
+        uses the first ObsID when that value is a comma-separated pair such as
+        "1342186612,1342186613".
         """
         rows = self._fetchdf(
             '''SELECT obsid
                FROM "AllFits"
                WHERE LOWER(COALESCE(file, '')) LIKE '%hpppmap%'
                   OR LOWER(COALESCE(file, '')) LIKE '%hpfmap%'
+                  OR LOWER(COALESCE(file, '')) LIKE '%hppjsmap%'
                GROUP BY obsid
                ORDER BY CAST(
                    CASE
@@ -328,6 +331,26 @@ class HerschelDB:
                 seen.add(obsid)
                 obsids.append(obsid)
         return obsids
+
+    def filter_obsids_without_psf_results(self, obsids: list[int] | list[str],
+                                          table: str = PSF_RESULTS_TABLE
+                                          ) -> list[int]:
+        """Keep only ObsIDs that have no rows in a PSF result table."""
+        obsids_int = [int(o) for o in obsids]
+        if not obsids_int:
+            return []
+        self.ensure_psf_results_table(table=table)
+        qtable = _quote_identifier(table)
+        unique_obsids = sorted(set(obsids_int))
+        placeholders = ','.join('?' for _ in unique_obsids)
+        rows = self.con.execute(
+            f'''SELECT DISTINCT ObsId
+                FROM {qtable}
+                WHERE ObsId IN ({placeholders})''',
+            unique_obsids,
+        ).fetchall()
+        existing = {int(r[0]) for r in rows}
+        return [obsid for obsid in obsids_int if obsid not in existing]
 
     def get_review_obsids(self,
                           classification_flags: tuple[int, ...] | list[int] | None = (1, 3),
@@ -802,6 +825,7 @@ class HerschelDB:
                FROM "AllFits"
                WHERE LOWER(COALESCE(file, '')) LIKE '%hpppmap%'
                   OR LOWER(COALESCE(file, '')) LIKE '%hpfmap%'
+                  OR LOWER(COALESCE(file, '')) LIKE '%hppjsmap%'
                ORDER BY CAST(
                    CASE
                        WHEN instr(obsid, ',') > 0
@@ -1058,6 +1082,140 @@ class HerschelDB:
                 )
         self.con.commit()
         return inserted
+
+    def sync_psf_source_simbad(self,
+                               table: str = PSF_RESULTS_TABLE,
+                               obsids: list[int] | list[str] | None = None,
+                               refresh_blank: bool = True,
+                               overwrite: bool = False,
+                               remove_stale: bool = False) -> dict[str, int]:
+        """Populate fitted-source review/Simbad rows from current fit results.
+
+        This is deliberately conservative.  It inserts missing rows and, by
+        default, repairs blank automatic ``psf_source_simbad`` rows once the
+        ``simbad_sources`` cache has been populated.  Non-empty Simbad matches
+        are left alone unless ``overwrite=True``.
+        """
+        self.ensure_psf_review_tables()
+        counts = {
+            'obsids': 0,
+            'sources': 0,
+            'classification_inserted': 0,
+            'simbad_inserted': 0,
+            'simbad_refreshed': 0,
+            'stale_deleted': 0,
+        }
+        if not self.table_exists(table):
+            return counts
+
+        if obsids is None:
+            qtable = _quote_identifier(table)
+            rows = self._fetchdf(
+                f'SELECT DISTINCT ObsId AS obsid FROM {qtable} ORDER BY ObsId')
+            obsids = [int(v) for v in rows['obsid'].tolist() if not pd.isna(v)]
+        else:
+            obsids = [int(o) for o in obsids]
+
+        for obsid in dict.fromkeys(obsids):
+            sources = self._current_psf_sources(obsid=obsid, table=table)
+            names = {str(s['name']) for s in sources}
+            if remove_stale:
+                before = self.con.total_changes
+                if names:
+                    placeholders = ','.join('?' for _ in names)
+                    params = [obsid, *sorted(names)]
+                    self.con.execute(
+                        f'''DELETE FROM {PSF_SOURCE_CLASSIFICATION_TABLE}
+                            WHERE obsid = ? AND name NOT IN ({placeholders})''',
+                        params,
+                    )
+                    self.con.execute(
+                        f'''DELETE FROM {PSF_SOURCE_SIMBAD_TABLE}
+                            WHERE obsid = ? AND name NOT IN ({placeholders})''',
+                        params,
+                    )
+                else:
+                    self.con.execute(
+                        f'''DELETE FROM {PSF_SOURCE_CLASSIFICATION_TABLE}
+                            WHERE obsid = ?''',
+                        (obsid,),
+                    )
+                    self.con.execute(
+                        f'''DELETE FROM {PSF_SOURCE_SIMBAD_TABLE}
+                            WHERE obsid = ?''',
+                        (obsid,),
+                    )
+                counts['stale_deleted'] += self.con.total_changes - before
+
+            counts['obsids'] += 1
+            counts['sources'] += len(sources)
+            for source in sources:
+                name = str(source['name'])
+                class_exists = self.con.execute(
+                    f'''SELECT 1 FROM {PSF_SOURCE_CLASSIFICATION_TABLE}
+                        WHERE obsid = ? AND name = ? LIMIT 1''',
+                    (obsid, name),
+                ).fetchone()
+                simbad_existing = self.con.execute(
+                    f'''SELECT simbad_name, match_source
+                        FROM {PSF_SOURCE_SIMBAD_TABLE}
+                        WHERE obsid = ? AND name = ?
+                        LIMIT 1''',
+                    (obsid, name),
+                ).fetchone()
+
+                class_row, simbad_row = self._source_seed(source)
+                if not class_exists:
+                    cols = list(class_row)
+                    placeholders = ','.join('?' for _ in cols)
+                    self.con.execute(
+                        f'''INSERT OR IGNORE INTO {PSF_SOURCE_CLASSIFICATION_TABLE}
+                            ({", ".join(cols)}) VALUES ({placeholders})''',
+                        tuple(class_row[col] for col in cols),
+                    )
+                    counts['classification_inserted'] += 1
+
+                if simbad_existing is None:
+                    cols = list(simbad_row)
+                    placeholders = ','.join('?' for _ in cols)
+                    self.con.execute(
+                        f'''INSERT OR IGNORE INTO {PSF_SOURCE_SIMBAD_TABLE}
+                            ({", ".join(cols)}) VALUES ({placeholders})''',
+                        tuple(simbad_row[col] for col in cols),
+                    )
+                    counts['simbad_inserted'] += 1
+                    continue
+
+                current_name = simbad_existing['simbad_name']
+                current_match_source = simbad_existing['match_source']
+                blank = current_name is None or str(current_name).strip() == ''
+                automatic = (current_match_source is None
+                             or str(current_match_source).strip() in {
+                                 '', 'nearest_simbad'})
+                should_refresh = overwrite or (refresh_blank and blank and automatic)
+                if not should_refresh:
+                    continue
+                if simbad_row['simbad_name'] is None and not overwrite:
+                    continue
+                self.con.execute(
+                    f'''UPDATE {PSF_SOURCE_SIMBAD_TABLE}
+                        SET simbad_name = ?,
+                            match_source = ?,
+                            match_sep_arcsec = ?,
+                            updated_at = ?
+                        WHERE obsid = ? AND name = ?''',
+                    (
+                        simbad_row['simbad_name'],
+                        simbad_row['match_source'],
+                        simbad_row['match_sep_arcsec'],
+                        simbad_row['updated_at'],
+                        obsid,
+                        name,
+                    ),
+                )
+                counts['simbad_refreshed'] += 1
+        self.con.commit()
+        return counts
 
     def rebuild_psf_review_tables_from_current_data(self) -> dict[str, int]:
         """Recreate review tables from AllFits and the current fits.
@@ -1389,7 +1547,7 @@ class HerschelDB:
 
     def table_exists(self, table: str) -> bool:
         rows = self._fetchdf(
-            "SELECT 1 FROM sqlite_master WHERE type='table' AND name=?",
+            "SELECT 1 FROM sqlite_master WHERE type IN ('table', 'view') AND name=?",
             (table,),
         )
         return not rows.empty
@@ -1529,5 +1687,7 @@ class HerschelDB:
         self.clear_psf_results(results[0]['ObsId'], table=table)
         for r in results:
             self.write_psf_result(r, table=table)
-        if table == PSF_RESULTS_TABLE:
-            self.sync_review_sources_for_obsid(results[0]['ObsId'], table=table)
+        if table in {PSF_RESULTS_TABLE, PSF_ADOPTED_RESULTS_TABLE}:
+            self.sync_psf_source_simbad(
+                table=table, obsids=[results[0]['ObsId']],
+                refresh_blank=True, remove_stale=True)

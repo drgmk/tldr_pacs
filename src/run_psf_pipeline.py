@@ -23,6 +23,9 @@ python run_psf_pipeline.py --obsid 1342188473 1342188887 1342189193
 # All IDL-style AllFits map groups:
 python run_psf_pipeline.py --all
 
+# Only AllFits map groups that have no rows in the selected result table:
+python run_psf_pipeline.py --all --missing-only
+
 # Default science run (jsmap maps, annulus sky, DC-in-fit). The results table and
 # the product folder are both derived from the configuration
 # (tldr_pacs_jsmap_annulus_dc); pass --results-table / --output only to override:
@@ -1757,6 +1760,9 @@ def main():
                     help='Worker processes for --all (default: 1; DB writes stay serial)')
     ap.add_argument('--limit', type=int, default=None,
                     help='Limit --all to the first N ObsIDs (useful for smoke tests)')
+    ap.add_argument('--missing-only', action='store_true',
+                    help='Process only ObsIDs with no rows in the selected results '
+                         'table. Works with --all or an explicit --obsid list.')
     ap.add_argument('--dry-run',  action='store_true',
                     help='Load images but skip fitting and DB writes')
     ap.add_argument('--no-products', action='store_true',
@@ -1816,6 +1822,12 @@ def main():
             if args.limit is not None:
                 obsids = obsids[:max(args.limit, 0)]
             print(f'Processing {len(obsids)} ObsIDs from AllFits map groups')
+        if args.missing_only:
+            n_before = len(obsids)
+            obsids = db.filter_obsids_without_psf_results(
+                obsids, table=args.results_table)
+            print(f'Missing-only filter for {args.results_table}: '
+                  f'{len(obsids)} / {n_before} ObsIDs need fitting')
 
         if args.all and args.workers > 1:
             n_ok, n_err = run_obsids_parallel(

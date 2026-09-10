@@ -188,7 +188,6 @@ def check_group(rows, tol: Tol):
     uniformity_problems: list of strings for identity columns that disagree.
     per_row_flags: list (one per input row) of lists of reason strings.
     """
-    n = len(rows)
     flags = [[] for _ in rows]
     problems = []
 
@@ -341,16 +340,23 @@ def merge_group(key, rows, n_flagged):
     }
 
 
-def build_merged(con, tol: Tol, table="psffitting_python", classes=DEFAULT_CLASSES):
+def build_merged(con, tol: Tol, table="psffitting_python", classes=DEFAULT_CLASSES,
+                 exclude_obsids=None):
     """Return (merged_rows, report) where report is a list of group findings.
 
     ``classes`` filters fit rows by ``classification_flag`` *before* grouping
     (default {1,3}, the focus stellar/disk sample); pass ``None`` to keep all.
+    ``exclude_obsids`` optionally drops specific observations before grouping,
+    useful for calibration-only checks that need to omit non-standard products
+    without changing the published catalogue default.
     """
     rows = build_rows(con, table)
     if classes is not None:
         keep = set(classes)
         rows = [r for r in rows if r.get("classification_flag") in keep]
+    if exclude_obsids:
+        drop = {int(o) for o in exclude_obsids}
+        rows = [r for r in rows if int(r.get("obsid")) not in drop]
     groups = collect_groups(rows)
     merged, report = [], []
     for key in sorted(groups, key=lambda k: (k[0], k[1])):

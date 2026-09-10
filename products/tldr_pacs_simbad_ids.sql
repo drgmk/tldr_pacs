@@ -2033,7 +2033,6 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* 53 Aqr','* 53 Aqr','HIP 110778',0,0),
 ('* 53 Aqr','* 53 Aqr','IDS 22211-1715 AB',0,0),
 ('* 53 Aqr','* 53 Aqr','IRAS 22238-1659',0,0),
-('* 53 Aqr','* 53 Aqr','NLTT 53842',0,0),
 ('* 53 Aqr','* 53 Aqr','PPMX J222634.2-164431',0,0),
 ('* 53 Aqr','* 53 Aqr','RBS 1862',0,0),
 ('* 53 Aqr','* 53 Aqr','SBC9 3509',0,0),
@@ -2515,9 +2514,9 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* 63 Gem','* 63 Gem','TD1 10122',0,0),
 ('* 63 Gem','* 63 Gem','TIC 60846097',0,0),
 ('* 63 Gem','* 63 Gem','TYC 1359-2673-1',0,0),
-('* 63 Gem','* 63 Gem','UBV 7202',0,0);
+('* 63 Gem','* 63 Gem','UBV 7202',0,0),
+('* 63 Gem','* 63 Gem','UBV M 13280',0,0);
 INSERT INTO `tldr_pacs_simbad_ids` VALUES
-('* 63 Gem','* 63 Gem','UBV M 13280',0,0),
 ('* 63 Gem','* 63 Gem','WDS J07277+2127A',0,0),
 ('* 63 Gem','* 63 Gem','WDS J07277+2127Aa,Ab',0,0),
 ('* 63 Gem','* 63 Gem','WEB 7215',0,0),
@@ -3016,9 +3015,9 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* 85 Peg','* 85 Peg','NSV 14809',0,0),
 ('* 85 Peg','* 85 Peg','PLX 5807',0,0),
 ('* 85 Peg','* 85 Peg','PLX 5807.00',0,0),
-('* 85 Peg','* 85 Peg','PM 23596+2649',0,0);
+('* 85 Peg','* 85 Peg','PM 23596+2649',0,0),
+('* 85 Peg','* 85 Peg','PPM 89344',0,0);
 INSERT INTO `tldr_pacs_simbad_ids` VALUES
-('* 85 Peg','* 85 Peg','PPM 89344',0,0),
 ('* 85 Peg','* 85 Peg','ROT 3472',0,0),
 ('* 85 Peg','* 85 Peg','SAO 91669',0,0),
 ('* 85 Peg','* 85 Peg','SBC7 977',0,0),
@@ -3357,6 +3356,69 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* alf Aql','* alf Aql','WDS J19508+0852A',0,0),
 ('* alf Aql','* alf Aql','WEB 17173',0,0),
 ('* alf Aql','* alf Aql','Zkh 297',0,0),
+('* alf CMa','* alf CMa','* 9 CMa',0,0),
+('* alf CMa','* alf CMa','* alf CMa',1,1),
+('* alf CMa','* alf CMa','* alf CMa A',0,0),
+('* alf CMa','* alf CMa','** AGC 1A',0,0),
+('* alf CMa','* alf CMa','2MASS J06450887-1642566',0,0),
+('* alf CMa','* alf CMa','8pc 379.21A',0,0),
+('* alf CMa','* alf CMa','ADS 5423 A',0,0),
+('* alf CMa','* alf CMa','AKARI-FIS-V1 J0645085-164258',0,0),
+('* alf CMa','* alf CMa','BD-16 1591',0,0),
+('* alf CMa','* alf CMa','BD-16 1591A',0,0),
+('* alf CMa','* alf CMa','CCDM J06451-1643A',0,0),
+('* alf CMa','* alf CMa','CEL 1368',0,0),
+('* alf CMa','* alf CMa','Ci 20 396',0,0),
+('* alf CMa','* alf CMa','CNS5 1676',0,0),
+('* alf CMa','* alf CMa','CSI-16 1591 1',0,0),
+('* alf CMa','* alf CMa','FK5 257',0,0),
+('* alf CMa','* alf CMa','GAT 474',0,0),
+('* alf CMa','* alf CMa','GC 8833',0,0),
+('* alf CMa','* alf CMa','GCRV 4392',0,0),
+('* alf CMa','* alf CMa','GEN# +1.00048915A',0,0),
+('* alf CMa','* alf CMa','GJ 244 A',0,0),
+('* alf CMa','* alf CMa','HD 48915',0,0),
+('* alf CMa','* alf CMa','HD 48915A',0,0),
+('* alf CMa','* alf CMa','HGAM 556',0,0),
+('* alf CMa','* alf CMa','HIC 32349',0,0),
+('* alf CMa','* alf CMa','HIP 32349',0,0),
+('* alf CMa','* alf CMa','HR 2491',0,0),
+('* alf CMa','* alf CMa','IDS 06408-1635 A',0,0),
+('* alf CMa','* alf CMa','IRAS 06429-1639',0,0),
+('* alf CMa','* alf CMa','IRAS S06429-1639',0,0),
+('* alf CMa','* alf CMa','IRAS S06430-1639',0,0),
+('* alf CMa','* alf CMa','IRC -20105',0,0),
+('* alf CMa','* alf CMa','JP11 1425',0,0),
+('* alf CMa','* alf CMa','LFT 486',0,0),
+('* alf CMa','* alf CMa','LHS 219',0,0),
+('* alf CMa','* alf CMa','LPM 243',0,0),
+('* alf CMa','* alf CMa','LTT 2638',0,0),
+('* alf CMa','* alf CMa','N30 1470',0,0),
+('* alf CMa','* alf CMa','NAME Sirius',0,0),
+('* alf CMa','* alf CMa','NAME Sirius A',0,0),
+('* alf CMa','* alf CMa','NLTT 16953',0,0),
+('* alf CMa','* alf CMa','NSV 17173',0,0),
+('* alf CMa','* alf CMa','PLX 1577',0,0),
+('* alf CMa','* alf CMa','PM 06430-1639A',0,0),
+('* alf CMa','* alf CMa','PMC 90-93 186',0,0),
+('* alf CMa','* alf CMa','PPM 217626',0,0),
+('* alf CMa','* alf CMa','RAFGL 1007',0,0),
+('* alf CMa','* alf CMa','Renson 13090',0,0),
+('* alf CMa','* alf CMa','ROT 1088',0,0),
+('* alf CMa','* alf CMa','SAO 151881',0,0),
+('* alf CMa','* alf CMa','SBC7 288',0,0),
+('* alf CMa','* alf CMa','SBC9 416',0,0),
+('* alf CMa','* alf CMa','SKY# 11855',0,0),
+('* alf CMa','* alf CMa','TD1 8027',0,0),
+('* alf CMa','* alf CMa','TIC 322899250',0,0),
+('* alf CMa','* alf CMa','TYC 5949-2777-1',0,0),
+('* alf CMa','* alf CMa','UBV 6709',0,0),
+('* alf CMa','* alf CMa','UBV M 12413',0,0),
+('* alf CMa','* alf CMa','USNO 816',0,0),
+('* alf CMa','* alf CMa','uvby98 100048915 A',0,0),
+('* alf CMa','* alf CMa','WDS J06451-1643A',0,0),
+('* alf CMa','* alf CMa','WEB 6525',0,0),
+('* alf CMa','* alf CMa','Zkh 91',0,0),
 ('* alf CMi','* alf CMi','* 10 CMi',0,0),
 ('* alf CMi','* alf CMi','* alf CMi',1,1),
 ('* alf CMi','* alf CMi','* alf CMi A',0,0),
@@ -3455,7 +3517,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* alf Cae','* alf Cae','EUVE J0440-41.8',0,0),
 ('* alf Cae','* alf Cae','FK5 1129',0,0),
 ('* alf Cae','* alf Cae','Gaia DR2 4815660547961306112',0,0),
-('* alf Cae','* alf Cae','Gaia DR3 4815660547961306112',0,0),
+('* alf Cae','* alf Cae','Gaia DR3 4815660547961306112',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* alf Cae','* alf Cae','GC 5708',0,0),
 ('* alf Cae','* alf Cae','GCRV 2753',0,0),
 ('* alf Cae','* alf Cae','GEN# +1.00029875',0,0),
@@ -3517,8 +3580,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* alf Cen A','* alf Cen A','NLTT 37984',0,0),
 ('* alf Cen A','* alf Cen A','PLX 3309',0,0),
 ('* alf Cen A','* alf Cen A','PM 14362-6038A',0,0),
-('* alf Cen A','* alf Cen A','PMSC 14328-6025A',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('* alf Cen A','* alf Cen A','PMSC 14328-6025A',0,0),
 ('* alf Cen A','* alf Cen A','PPM 360911',0,0),
 ('* alf Cen A','* alf Cen A','SKY# 26645',0,0),
 ('* alf Cen A','* alf Cen A','SPOCS 610',0,0),
@@ -3956,7 +4018,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* alf Lyr','* alf Lyr','PPM 81558',0,0),
 ('* alf Lyr','* alf Lyr','RAFGL 2208',0,0),
 ('* alf Lyr','* alf Lyr','ROT 2633',0,0),
-('* alf Lyr','* alf Lyr','SAO 67174',0,0),
+('* alf Lyr','* alf Lyr','SAO 67174',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* alf Lyr','* alf Lyr','SKY# 34103',0,0),
 ('* alf Lyr','* alf Lyr','TD1 22883',0,0),
 ('* alf Lyr','* alf Lyr','TIC 157587146',0,0),
@@ -4018,8 +4081,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* alf Pic','* alf Pic','1RXS J064812.0-615623',0,0),
 ('* alf Pic','* alf Pic','2MASS J06481145-6156290',0,0),
 ('* alf Pic','* alf Pic','[TDQ2000] SRX 12',0,0),
-('* alf Pic','* alf Pic','CD-61 1478',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('* alf Pic','* alf Pic','CD-61 1478',0,0),
 ('* alf Pic','* alf Pic','CEL 1399',0,0),
 ('* alf Pic','* alf Pic','CPC 20.1 1635',0,0),
 ('* alf Pic','* alf Pic','CPD-61 720',0,0),
@@ -4457,7 +4519,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* bet Ari','* bet Ari','BD+20 306',0,0),
 ('* bet Ari','* bet Ari','CCDM J01546+2048AB',0,0),
 ('* bet Ari','* bet Ari','CEL 180',0,0),
-('* bet Ari','* bet Ari','CNS5 495',0,0),
+('* bet Ari','* bet Ari','CNS5 495',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* bet Ari','* bet Ari','CSV 100146',0,0),
 ('* bet Ari','* bet Ari','FK5 66',0,0),
 ('* bet Ari','* bet Ari','Gaia DR2 97054342356001024',0,0),
@@ -4519,8 +4582,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* bet CVn','* bet CVn','GJ 475',0,0),
 ('* bet CVn','* bet CVn','HD 109358',0,0),
 ('* bet CVn','* bet CVn','HIC 61317',0,0),
-('* bet CVn','* bet CVn','HIP 61317',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('* bet CVn','* bet CVn','HIP 61317',0,0),
 ('* bet CVn','* bet CVn','HR 4785',0,0),
 ('* bet CVn','* bet CVn','IRAS 12313+4137',0,0),
 ('* bet CVn','* bet CVn','IRC +40236',0,0),
@@ -4958,7 +5020,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* bet UMa','* bet UMa','IRAS 10588+5639',0,0),
 ('* bet UMa','* bet UMa','IRC +60206',0,0),
 ('* bet UMa','* bet UMa','JP11 2018',0,0),
-('* bet UMa','* bet UMa','N30 2593',0,0),
+('* bet UMa','* bet UMa','N30 2593',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* bet UMa','* bet UMa','NAME Merak',0,0),
 ('* bet UMa','* bet UMa','NSV 5053',0,0),
 ('* bet UMa','* bet UMa','PLX 2567',0,0),
@@ -5020,8 +5083,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* bet Vir','* bet Vir','N30 2758',0,0),
 ('* bet Vir','* bet Vir','NAME Zavijava',0,0),
 ('* bet Vir','* bet Vir','NLTT 28736',0,0),
-('* bet Vir','* bet Vir','PLX 2739',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('* bet Vir','* bet Vir','PLX 2739',0,0),
 ('* bet Vir','* bet Vir','PLX 2739.00',0,0),
 ('* bet Vir','* bet Vir','PM 11481+0203',0,0),
 ('* bet Vir','* bet Vir','PMC 90-93 320',0,0),
@@ -5459,7 +5521,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* chi Her','* chi Her','SAO 45772',0,0),
 ('* chi Her','* chi Her','SKY# 28683',0,0),
 ('* chi Her','* chi Her','SPOCS 674',0,0),
-('* chi Her','* chi Her','TD1 18659',0,0),
+('* chi Her','* chi Her','TD1 18659',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* chi Her','* chi Her','TIC 157364190',0,0),
 ('* chi Her','* chi Her','TYC 3057-2021-1',0,0),
 ('* chi Her','* chi Her','UBV 13499',0,0),
@@ -5521,8 +5584,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* del Cap','* del Cap','CCDM J21470-1607A',0,0),
 ('* del Cap','* del Cap','CMC 164644',0,0),
 ('* del Cap','* del Cap','CNS5 5370',0,0),
-('* del Cap','* del Cap','CSI-16 5943 1',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('* del Cap','* del Cap','CSI-16 5943 1',0,0),
 ('* del Cap','* del Cap','EUVE J2147-16.1',0,0),
 ('* del Cap','* del Cap','FK5 819',0,0),
 ('* del Cap','* del Cap','Gaia DR3 6838311796136238976',0,0),
@@ -5960,7 +6022,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* del Scl','* del Scl','CPD-28 7721',0,0),
 ('* del Scl','* del Scl','CTLGM 6158',0,0),
 ('* del Scl','* del Scl','EUVE J2348-28.1',0,0),
-('* del Scl','* del Scl','FK5 896',0,0),
+('* del Scl','* del Scl','FK5 896',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* del Scl','* del Scl','Gaia DR2 2328250059757795072',0,0),
 ('* del Scl','* del Scl','Gaia DR3 2328250059757795072',0,0),
 ('* del Scl','* del Scl','GC 33050',0,0),
@@ -6022,8 +6085,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* del Tri','* del Tri','IRAS 02140+3359',0,0),
 ('* del Tri','* del Tri','IRAS F02140+3359',0,0),
 ('* del Tri','* del Tri','LFT 198',0,0),
-('* del Tri','* del Tri','LHS 154',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('* del Tri','* del Tri','LHS 154',0,0),
 ('* del Tri','* del Tri','LSPM J0217+3413',0,0),
 ('* del Tri','* del Tri','LTT 10770',0,0),
 ('* del Tri','* del Tri','N30 462',0,0),
@@ -6461,7 +6523,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* eps Ind','* eps Ind','N30 4855',0,0),
 ('* eps Ind','* eps Ind','NLTT 52724',0,0),
 ('* eps Ind','* eps Ind','PLX 5314',0,0),
-('* eps Ind','* eps Ind','PLX 5314.00',0,0),
+('* eps Ind','* eps Ind','PLX 5314.00',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* eps Ind','* eps Ind','PM 21596-5700',0,0),
 ('* eps Ind','* eps Ind','PPM 349918',0,0),
 ('* eps Ind','* eps Ind','RBS 1817',0,0),
@@ -6523,8 +6586,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* eps Ser','* eps Ser','Gaia DR2 4426032591024853504',0,0),
 ('* eps Ser','* eps Ser','Gaia DR3 4426032591025363200',0,0),
 ('* eps Ser','* eps Ser','GC 21288',0,0),
-('* eps Ser','* eps Ser','GCRV 9131',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('* eps Ser','* eps Ser','GCRV 9131',0,0),
 ('* eps Ser','* eps Ser','GEN# +1.00141795',0,0),
 ('* eps Ser','* eps Ser','GJ 3921',0,0),
 ('* eps Ser','* eps Ser','GSC 00360-01226',0,0),
@@ -6962,7 +7024,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* eta Tel','* eta Tel','WISE J192251.21-542527.0',0,0),
 ('* eta Tel','* eta Tel','WISEA J192251.22-542526.9',0,0),
 ('* eta Tuc','* eta Tuc','* eta Tuc',1,1),
-('* eta Tuc','* eta Tuc','** EHR 22',0,0),
+('* eta Tuc','* eta Tuc','** EHR 22',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* eta Tuc','* eta Tuc','1RXS J235734.2-641739',0,0),
 ('* eta Tuc','* eta Tuc','2MASS J23573507-6417536',0,0),
 ('* eta Tuc','* eta Tuc','CPC 21 5383',0,0),
@@ -7024,8 +7087,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* f UMa','* f UMa','UBV M 15089',0,0),
 ('* f UMa','* f UMa','UCAC4 709-048460',0,0),
 ('* f UMa','* f UMa','uvby98 100078209',0,0),
-('* f UMa','* f UMa','WDS J09089+5136A',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('* f UMa','* f UMa','WDS J09089+5136A',0,0),
 ('* f UMa','* f UMa','WEB 8576',0,0),
 ('* f UMa','* f UMa','WISE J090852.12+513616.5',0,0),
 ('* f UMa','* f UMa','YZ 51 3308',0,0),
@@ -7128,6 +7190,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* gam Cen','* gam Cen','JP11 2264',0,0),
 ('* gam Cen','* gam Cen','LTT 4841',0,0),
 ('* gam Cen','* gam Cen','N30 2924',0,0),
+('* gam Cen','* gam Cen','NLTT 31539',0,0),
 ('* gam Cen','* gam Cen','PLX 2922',0,0),
 ('* gam Cen','* gam Cen','PPM 317697',0,0),
 ('* gam Cen','* gam Cen','ROT 1867',0,0),
@@ -7462,7 +7525,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* gam Pav','* gam Pav','TYC 9111-1423-1',0,0),
 ('* gam Pav','* gam Pav','UBV 18453',0,0),
 ('* gam Pav','* gam Pav','UBV M 25659',0,0),
-('* gam Pav','* gam Pav','uvby98 100203608',0,0),
+('* gam Pav','* gam Pav','uvby98 100203608',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* gam Pav','* gam Pav','WEB 19198',0,0),
 ('* gam Pav','* gam Pav','WISE J212626.99-652149.2',0,0),
 ('* gam Pav','* gam Pav','WISEA J212626.64-652156.8',0,0),
@@ -7525,8 +7589,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* gam Ser','* gam Ser','WISEA J155627.41+153928.7',0,0),
 ('* gam Ser','* gam Ser','YZ 15 5702',0,0),
 ('* gam Tri','* gam Tri','* 9 Tri',0,0),
-('* gam Tri','* gam Tri','* gam Tri',1,1);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('* gam Tri','* gam Tri','* gam Tri',1,1),
 ('* gam Tri','* gam Tri','2MASS J02171888+3350500',0,0),
 ('* gam Tri','* gam Tri','[DML87] 45',0,0),
 ('* gam Tri','* gam Tri','AG+33 212',0,0),
@@ -7963,7 +8026,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* iot Cen','* iot Cen','SRS 30496',0,0),
 ('* iot Cen','* iot Cen','TIC 30753143',0,0),
 ('* iot Cen','* iot Cen','TYC 7275-2074-1',0,0),
-('* iot Cen','* iot Cen','UBV 12043',0,0),
+('* iot Cen','* iot Cen','UBV 12043',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* iot Cen','* iot Cen','UBV M 19277',0,0),
 ('* iot Cen','* iot Cen','uvby98 100115892',0,0),
 ('* iot Cen','* iot Cen','WEB 11498',0,0),
@@ -8026,8 +8090,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* iot Del','* iot Del','Renson 54820',0,0),
 ('* iot Del','* iot Del','SAO 106322',0,0),
 ('* iot Del','* iot Del','SBC7 822',0,0),
-('* iot Del','* iot Del','SBC9 1249',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('* iot Del','* iot Del','SBC9 1249',0,0),
 ('* iot Del','* iot Del','SKY# 39064',0,0),
 ('* iot Del','* iot Del','TD1 27037',0,0),
 ('* iot Del','* iot Del','TIC 375220187',0,0),
@@ -8464,7 +8527,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* kap Tuc','* kap Tuc','GJ 55.3',0,0),
 ('* kap Tuc','* kap Tuc','GJ 55.3 A',0,0),
 ('* kap Tuc','* kap Tuc','GJ 9049',0,0),
-('* kap Tuc','* kap Tuc','GJ 9049 A',0,0),
+('* kap Tuc','* kap Tuc','GJ 9049 A',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* kap Tuc','* kap Tuc','GSC 09136-01760',0,0),
 ('* kap Tuc','* kap Tuc','HD 7788',0,0),
 ('* kap Tuc','* kap Tuc','HD 7788A',0,0),
@@ -8527,8 +8591,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* kap01 Cet','* kap01 Cet','GSC 00059-01947',0,0),
 ('* kap01 Cet','* kap01 Cet','HD 20630',0,0),
 ('* kap01 Cet','* kap01 Cet','HIC 15457',0,0),
-('* kap01 Cet','* kap01 Cet','HIP 15457',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('* kap01 Cet','* kap01 Cet','HIP 15457',0,0),
 ('* kap01 Cet','* kap01 Cet','HR 996',0,0),
 ('* kap01 Cet','* kap01 Cet','IDS 03141+0300 A',0,0),
 ('* kap01 Cet','* kap01 Cet','IRAS 03167+0311',0,0),
@@ -8965,7 +9028,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* lam Psc','* lam Psc','WEB 20626',0,0),
 ('* lam Psc','* lam Psc','YZ 0 3314',0,0),
 ('* lam Psc','* lam Psc','YZ 1 8141',0,0),
-('* lam Ser','* lam Ser','* 27 Ser',0,0),
+('* lam Ser','* lam Ser','* 27 Ser',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* lam Ser','* lam Ser','* lam Ser',1,1),
 ('* lam Ser','* lam Ser','1E 1544.0+0730',0,0),
 ('* lam Ser','* lam Ser','1RXS J154625.5+072111',0,0),
@@ -9028,8 +9092,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* lam UMa','* lam UMa','GC 14113',0,0),
 ('* lam UMa','* lam UMa','GCRV 6480',0,0),
 ('* lam UMa','* lam UMa','GEN# +1.00089021',0,0),
-('* lam UMa','* lam UMa','GSC 03007-01286',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('* lam UMa','* lam UMa','GSC 03007-01286',0,0),
 ('* lam UMa','* lam UMa','HD 89021',0,0),
 ('* lam UMa','* lam UMa','HIC 50372',0,0),
 ('* lam UMa','* lam UMa','HIP 50372',0,0),
@@ -9466,7 +9529,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* nu.02 Lup','* nu.02 Lup','HIP 75181',0,0),
 ('* nu.02 Lup','* nu.02 Lup','HR 5699',0,0),
 ('* nu.02 Lup','* nu.02 Lup','IRAS 15183-4808',0,0),
-('* nu.02 Lup','* nu.02 Lup','LFT 1200',0,0),
+('* nu.02 Lup','* nu.02 Lup','LFT 1200',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* nu.02 Lup','* nu.02 Lup','LHS 395',0,0),
 ('* nu.02 Lup','* nu.02 Lup','LPM 565',0,0),
 ('* nu.02 Lup','* nu.02 Lup','LTT 6125',0,0),
@@ -9529,8 +9593,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* ome Dra','* ome Dra','PMC 90-93 471',0,0),
 ('* ome Dra','* ome Dra','PPM 20477',0,0),
 ('* ome Dra','* ome Dra','RBS 1656',0,0),
-('* ome Dra','* ome Dra','RE J1736+684',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('* ome Dra','* ome Dra','RE J1736+684',0,0),
 ('* ome Dra','* ome Dra','RE J173650+684534',0,0),
 ('* ome Dra','* ome Dra','ROT 2481',0,0),
 ('* ome Dra','* ome Dra','RX J1736.9+6845',0,0),
@@ -9967,7 +10030,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* pi. Men','* pi. Men','SKY# 9102',0,0),
 ('* pi. Men','* pi. Men','SPOCS 271',0,0),
 ('* pi. Men','* pi. Men','TD1 5445',0,0),
-('* pi. Men','* pi. Men','TIC 261136679',0,0),
+('* pi. Men','* pi. Men','TIC 261136679',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* pi. Men','* pi. Men','TOI-144',0,0),
 ('* pi. Men','* pi. Men','TYC 9386-2614-1',0,0),
 ('* pi. Men','* pi. Men','UBV 5958',0,0),
@@ -10030,8 +10094,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* pi. PsA','* pi. PsA','N30 5069',0,0),
 ('* pi. PsA','* pi. PsA','PLX 5581',0,0),
 ('* pi. PsA','* pi. PsA','PLX 5581.00',0,0),
-('* pi. PsA','* pi. PsA','PMC 90-93 1138',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('* pi. PsA','* pi. PsA','PMC 90-93 1138',0,0),
 ('* pi. PsA','* pi. PsA','PPM 303321',0,0),
 ('* pi. PsA','* pi. PsA','RBS 1936',0,0),
 ('* pi. PsA','* pi. PsA','Renson 60045',0,0),
@@ -10468,7 +10531,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* psi01 Dra B','* psi01 Dra B','LSPM J1741+7209',0,0),
 ('* psi01 Dra B','* psi01 Dra B','LTT 15259',0,0),
 ('* psi01 Dra B','* psi01 Dra B','NLTT 45388',0,0),
-('* psi01 Dra B','* psi01 Dra B','PPM 9605',0,0),
+('* psi01 Dra B','* psi01 Dra B','PPM 9605',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* psi01 Dra B','* psi01 Dra B','ROT 2496',0,0),
 ('* psi01 Dra B','* psi01 Dra B','SAO 8891',0,0),
 ('* psi01 Dra B','* psi01 Dra B','SKY# 31978',0,0),
@@ -10531,8 +10595,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* q Vel','* q Vel','CD-41 5713',0,0),
 ('* q Vel','* q Vel','CPC 0 8335',0,0),
 ('* q Vel','* q Vel','CPD-41 4418',0,0),
-('* q Vel','* q Vel','FK5 382',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('* q Vel','* q Vel','FK5 382',0,0),
 ('* q Vel','* q Vel','Gaia DR2 5416916936742353280',0,0),
 ('* q Vel','* q Vel','Gaia DR3 5416916936743969152',0,0),
 ('* q Vel','* q Vel','GC 14076',0,0),
@@ -10969,7 +11032,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* sig And','* sig And','2MASS J00181967+3647070',0,0),
 ('* sig And','* sig And','AG+36 28',0,0),
 ('* sig And','* sig And','BD+35 44',0,0),
-('* sig And','* sig And','CSV 100011',0,0),
+('* sig And','* sig And','CSV 100011',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* sig And','* sig And','FK5 1005',0,0),
 ('* sig And','* sig And','Gaia DR2 378607281313491328',0,0),
 ('* sig And','* sig And','Gaia DR3 378607281314502016',0,0),
@@ -11032,8 +11096,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* sig Boo','* sig Boo','IDS 14304+3011 A',0,0),
 ('* sig Boo','* sig Boo','IRAS 14325+2957',0,0),
 ('* sig Boo','* sig Boo','JP11 2519',0,0),
-('* sig Boo','* sig Boo','LSPM J1434+2944',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('* sig Boo','* sig Boo','LSPM J1434+2944',0,0),
 ('* sig Boo','* sig Boo','LTT 14299',0,0),
 ('* sig Boo','* sig Boo','N30 3303',0,0),
 ('* sig Boo','* sig Boo','NLTT 37785',0,0),
@@ -11470,7 +11533,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* tau PsA','* tau PsA','CPC 17 12046',0,0),
 ('* tau PsA','* tau PsA','CPD-33 6227',0,0),
 ('* tau PsA','* tau PsA','Gaia DR2 6612242034982766848',0,0),
-('* tau PsA','* tau PsA','Gaia DR3 6612242034982766848',0,0),
+('* tau PsA','* tau PsA','Gaia DR3 6612242034982766848',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* tau PsA','* tau PsA','GC 31003',0,0),
 ('* tau PsA','* tau PsA','GCRV 13929',0,0),
 ('* tau PsA','* tau PsA','GEN# +1.00210302',0,0),
@@ -11533,8 +11597,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* tau01 Eri','* tau01 Eri','* 1 Eri',0,0),
 ('* tau01 Eri','* tau01 Eri','* 90 Cet',0,0),
 ('* tau01 Eri','* tau01 Eri','* tau01 Eri',1,1),
-('* tau01 Eri','* tau01 Eri','1RXS J024506.5-183416',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('* tau01 Eri','* tau01 Eri','1RXS J024506.5-183416',0,0),
 ('* tau01 Eri','* tau01 Eri','2E 0242.7-1846',0,0),
 ('* tau01 Eri','* tau01 Eri','2E 658',0,0),
 ('* tau01 Eri','* tau01 Eri','2EUVE J0245-18.5',0,0),
@@ -11971,7 +12034,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* tet Peg','* tet Peg','HIC 109427',0,0),
 ('* tet Peg','* tet Peg','HIP 109427',0,0),
 ('* tet Peg','* tet Peg','HR 8450',0,0),
-('* tet Peg','* tet Peg','IRAS 22076+0557',0,0),
+('* tet Peg','* tet Peg','IRAS 22076+0557',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* tet Peg','* tet Peg','JP11 3458',0,0),
 ('* tet Peg','* tet Peg','LSPM J2210+0611',0,0),
 ('* tet Peg','* tet Peg','LTT 16484',0,0),
@@ -12034,8 +12098,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* tet Per','* tet Per','PLX 549',0,0),
 ('* tet Per','* tet Per','PMC 90-93 67',0,0),
 ('* tet Per','* tet Per','PPM 45428',0,0),
-('* tet Per','* tet Per','ROT 367',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('* tet Per','* tet Per','ROT 367',0,0),
 ('* tet Per','* tet Per','SAO 38288',0,0),
 ('* tet Per','* tet Per','SKY# 4109',0,0),
 ('* tet Per','* tet Per','SPOCS 138',0,0),
@@ -12472,7 +12535,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* zet Lep','* zet Lep','FK5 219',0,0),
 ('* zet Lep','* zet Lep','Gaia DR2 2996171698248345984',0,0),
 ('* zet Lep','* zet Lep','Gaia DR3 2996171698248699904',0,0),
-('* zet Lep','* zet Lep','GC 7247',0,0),
+('* zet Lep','* zet Lep','GC 7247',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* zet Lep','* zet Lep','GCRV 3591',0,0),
 ('* zet Lep','* zet Lep','GEN# +1.00038678',0,0),
 ('* zet Lep','* zet Lep','GJ 217.1',0,0),
@@ -12535,8 +12599,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('* zet Sgr','* zet Sgr','SRS 44082',0,0),
 ('* zet Sgr','* zet Sgr','TD1 23703',0,0),
 ('* zet Sgr','* zet Sgr','TIC 30504485',0,0),
-('* zet Sgr','* zet Sgr','TYC 6885-2837-1',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('* zet Sgr','* zet Sgr','TYC 6885-2837-1',0,0),
 ('* zet Sgr','* zet Sgr','UBV 16147',0,0),
 ('* zet Sgr','* zet Sgr','UBV M 23406',0,0),
 ('* zet Sgr','* zet Sgr','UCAC4 301-255103',0,0),
@@ -12973,7 +13036,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('2MASS J04144739+2803055','2MASS J04144739+2803055','AP J04144739+2803055',0,0),
 ('2MASS J04144739+2803055','2MASS J04144739+2803055','Gaia DR2 163177116226018944',0,0),
 ('2MASS J04144739+2803055','2MASS J04144739+2803055','Gaia DR3 163177116226018944',0,0),
-('2MASS J04144739+2803055','2MASS J04144739+2803055','LAMOST J041447.38+280305.5',0,0),
+('2MASS J04144739+2803055','2MASS J04144739+2803055','LAMOST J041447.38+280305.5',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('2MASS J04144739+2803055','2MASS J04144739+2803055','TIC 56627488',0,0),
 ('2MASS J04144739+2803055','2MASS J04144739+2803055','WISE J041447.39+280305.3',0,0),
 ('2MASS J04144739+2803055','2MASS J04144739+2803055','WISEA J041447.40+280305.2',0,0),
@@ -13036,8 +13100,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('2MASS J04214013+2814224','2MASS J04214013+2814224','Gaia DR3 164530511961426176',0,0),
 ('2MASS J04214013+2814224','2MASS J04214013+2814224','TIC 58431454',0,0),
 ('2MASS J04214013+2814224','2MASS J04214013+2814224','WISE J042140.14+281422.2',0,0),
-('2MASS J04214013+2814224','2MASS J04214013+2814224','WISEA J042140.15+281422.1',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('2MASS J04214013+2814224','2MASS J04214013+2814224','WISEA J042140.15+281422.1',0,0),
 ('2MASS J04214013+2814224','2MASS J04214013+2814224','XEST 21-026',0,0),
 ('2MASS J04215450+2652315','2MASS J04215450+2652315','2MASS J04215450+2652315',1,1),
 ('2MASS J04215450+2652315','2MASS J04215450+2652315','[LLQ2015] TMO 54',0,0),
@@ -13474,7 +13537,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('2MASS J05061674+2446102','2MASS J05061674+2446102','Gaia DR3 3419186939943738880',0,0),
 ('2MASS J05061674+2446102','2MASS J05061674+2446102','TIC 357056754',0,0),
 ('2MASS J05061674+2446102','2MASS J05061674+2446102','WISE J050616.74+244610.0',0,0),
-('2MASS J05061674+2446102','2MASS J05061674+2446102','WISEA J050616.75+244609.9',0,0),
+('2MASS J05061674+2446102','2MASS J05061674+2446102','WISEA J050616.75+244609.9',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('2MASS J05064662+2104296','2MASS J05064662+2104296','2MASS J05064662+2104296',1,1),
 ('2MASS J05064662+2104296','2MASS J05064662+2104296','[SCH2006b] J0506466+2104298',0,0),
 ('2MASS J05064662+2104296','2MASS J05064662+2104296','AP J05064662+2104296',0,0),
@@ -13537,8 +13601,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('2MASS J19012901-3701484','2MASS J19012901-3701484','[SHJ2008] G-94',0,0),
 ('2MASS J19012901-3701484','2MASS J19012901-3701484','AP J19012901-3701484',0,0),
 ('2MASS J19012901-3701484','2MASS J19012901-3701484','DENIS J190129.0-370148',0,0),
-('2MASS J19012901-3701484','2MASS J19012901-3701484','Gaia DR2 6731197304643738368',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('2MASS J19012901-3701484','2MASS J19012901-3701484','Gaia DR2 6731197304643738368',0,0),
 ('2MASS J19012901-3701484','2MASS J19012901-3701484','Gaia DR3 6731197304643738368',0,0),
 ('2MASS J19012901-3701484','2MASS J19012901-3701484','ISO-CrA 137',0,0),
 ('2MASS J19012901-3701484','2MASS J19012901-3701484','SSTgbs J1901290-370148',0,0),
@@ -13975,7 +14038,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('BD+19 5116','BD+19 5116','[GKL99] 448',0,0),
 ('BD+19 5116','BD+19 5116','[GKL99] 449',0,0),
 ('BD+19 5116','BD+19 5116','[HFE83] 1547',0,0),
-('BD+19 5116','BD+19 5116','[RHG95] 3705',0,0),
+('BD+19 5116','BD+19 5116','[RHG95] 3705',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('BD+19 5116','BD+19 5116','[WXD99] J233151.98+195648.0',0,0),
 ('BD+19 5116','BD+19 5116','AAVSO 2326+19',0,0),
 ('BD+19 5116','BD+19 5116','AKARI-IRC-V1 J2331524+195613',0,0),
@@ -14038,8 +14102,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('BD+21 577','BD+21 577','ADS 2948 A',0,0),
 ('BD+21 577','BD+21 577','AG+22 377',0,0),
 ('BD+21 577','BD+21 577','BD+21 577',1,1),
-('BD+21 577','BD+21 577','CCDM J04029+2208A',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('BD+21 577','BD+21 577','CCDM J04029+2208A',0,0),
 ('BD+21 577','BD+21 577','CSI+21 577 1',0,0),
 ('BD+21 577','BD+21 577','EPIC 210946924',0,0),
 ('BD+21 577','BD+21 577','Gaia DR1 53159291259100928',0,0),
@@ -14476,7 +14539,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('BD+45 2247','BD+45 2247','LTT 14455',0,0),
 ('BD+45 2247','BD+45 2247','MCC 314',0,0),
 ('BD+45 2247','BD+45 2247','NLTT 39083',0,0),
-('BD+45 2247','BD+45 2247','PLX 3394',0,0),
+('BD+45 2247','BD+45 2247','PLX 3394',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('BD+45 2247','BD+45 2247','PLX 3394.00',0,0),
 ('BD+45 2247','BD+45 2247','PM J15009+4525',0,0),
 ('BD+45 2247','BD+45 2247','PPM 54474',0,0),
@@ -14539,8 +14603,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('BD+62 780','BD+62 780','WEB 5346',0,0),
 ('BD+62 780','BD+62 780','WISEA J054548.70+621404.5',0,0),
 ('BD+67 552','BD+67 552','** YR 13',0,0),
-('BD+67 552','BD+67 552','2MASS J08362561+6717419',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('BD+67 552','BD+67 552','2MASS J08362561+6717419',0,0),
 ('BD+67 552','BD+67 552','[HFE83] 591',0,0),
 ('BD+67 552','BD+67 552','[RHG95] 1340',0,0),
 ('BD+67 552','BD+67 552','AG+67 400',0,0),
@@ -14977,7 +15040,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('BD-17 6768','BD-17 6768','StKM 2-1741',0,0),
 ('BD-17 6768','BD-17 6768','TIC 434103039',0,0),
 ('BD-17 6768','BD-17 6768','TYC 6403-1115-1',0,0),
-('BD-17 6768','BD-17 6768','UBV M 5501',0,0),
+('BD-17 6768','BD-17 6768','UBV M 5501',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('BD-17 6768','BD-17 6768','UCAC2 25677176',0,0),
 ('BD-17 6768','BD-17 6768','UCAC3 147-407353',0,0),
 ('BD-17 6768','BD-17 6768','UCAC4 367-183219',0,0),
@@ -15040,8 +15104,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('CD-30 2310','CD-30 2310','1RXS J051829.7-300135',0,0),
 ('CD-30 2310','CD-30 2310','1SWASP J051829.04-300132.0',0,0),
 ('CD-30 2310','CD-30 2310','2MASS J05182904-3001321',0,0),
-('CD-30 2310','CD-30 2310','ASAS J051829-3001.5',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('CD-30 2310','CD-30 2310','ASAS J051829-3001.5',0,0),
 ('CD-30 2310','CD-30 2310','CD-30 2310',1,1),
 ('CD-30 2310','CD-30 2310','Gaia DR1 2906284041399894784',0,0),
 ('CD-30 2310','CD-30 2310','Gaia DR2 2906284045696794880',0,0),
@@ -15478,7 +15541,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('CD-54 7336','CD-54 7336','Gaia DR3 5924485966955008896',0,0),
 ('CD-54 7336','CD-54 7336','GALAH 150827002501040',0,0),
 ('CD-54 7336','CD-54 7336','GSC 08728-02262',0,0),
-('CD-54 7336','CD-54 7336','PPM 346055',0,0),
+('CD-54 7336','CD-54 7336','PPM 346055',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('CD-54 7336','CD-54 7336','SAO 244790',0,0),
 ('CD-54 7336','CD-54 7336','TIC 360323842',0,0),
 ('CD-54 7336','CD-54 7336','TYC 8728-2262-1',0,0),
@@ -15493,25 +15557,30 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('CD-61 6893','CD-61 6893','PPM 366687',0,0),
 ('CD-61 6893','CD-61 6893','TIC 234299476',0,0),
 ('CD-61 6893','CD-61 6893','TYC 9127-619-1',0,0),
-('CD-62 1338A','CD-62 1338A','** RMK 26A',0,0),
-('CD-62 1338A','CD-62 1338A','CCDM J20516-6226A',0,0),
-('CD-62 1338A','CD-62 1338A','CD-62 1338A',1,1),
-('CD-62 1338A','CD-62 1338A','CPC 20.1 6230',0,0),
-('CD-62 1338A','CD-62 1338A','CPD-62 6180A',0,0),
-('CD-62 1338A','CD-62 1338A','CSI-62 6180 41',0,0),
-('CD-62 1338A','CD-62 1338A','Gaia DR2 6450817578949550976',0,0),
-('CD-62 1338A','CD-62 1338A','Gaia DR3 6450817578949550976',0,0),
-('CD-62 1338A','CD-62 1338A','GC 29042',0,0),
-('CD-62 1338A','CD-62 1338A','GCRV 71450',0,0),
-('CD-62 1338A','CD-62 1338A','HD 198160',0,0),
-('CD-62 1338A','CD-62 1338A','HR 7959',0,0),
-('CD-62 1338A','CD-62 1338A','IDS 20433-6248 A',0,0),
-('CD-62 1338A','CD-62 1338A','SAO 254883',0,0),
-('CD-62 1338A','CD-62 1338A','SKY# 39587',0,0),
-('CD-62 1338A','CD-62 1338A','TYC 9105-1342-1',0,0),
-('CD-62 1338A','CD-62 1338A','UCAC4 138-190599',0,0),
-('CD-62 1338A','CD-62 1338A','WDS J20516-6226A',0,0),
-('CD-62 1338A','CD-62 1338A','WEB 18682',0,0),
+('CD-62 1338','CD-62 1338','** RMK 26',0,0),
+('CD-62 1338','CD-62 1338','2MASS J20513868-6225453',0,0),
+('CD-62 1338','CD-62 1338','AKARI-IRC-V1 J2051389-622545',0,0),
+('CD-62 1338','CD-62 1338','CCDM J20516-6226AB',0,0),
+('CD-62 1338','CD-62 1338','CD-62 1338',1,1),
+('CD-62 1338','CD-62 1338','CPD-62 6180',0,0),
+('CD-62 1338','CD-62 1338','CSI-62 6180 43',0,0),
+('CD-62 1338','CD-62 1338','DENIS J205138.6-622544',0,0),
+('CD-62 1338','CD-62 1338','GEN# +1.00198160',0,0),
+('CD-62 1338','CD-62 1338','HIC 102962',0,0),
+('CD-62 1338','CD-62 1338','HIP 102962',0,0),
+('CD-62 1338','CD-62 1338','IDS 20433-6248 AB',0,0),
+('CD-62 1338','CD-62 1338','IRAS 20474-6237',0,0),
+('CD-62 1338','CD-62 1338','IRAS F20474-6237',0,0),
+('CD-62 1338','CD-62 1338','N30 4610',0,0),
+('CD-62 1338','CD-62 1338','PPM 364811',0,0),
+('CD-62 1338','CD-62 1338','RAVE J205138.7-622545',0,0),
+('CD-62 1338','CD-62 1338','TIC 341080012',0,0),
+('CD-62 1338','CD-62 1338','UBV 18010',0,0),
+('CD-62 1338','CD-62 1338','UBV M 25171',0,0),
+('CD-62 1338','CD-62 1338','uvby98 100198160',0,0),
+('CD-62 1338','CD-62 1338','WDS J20516-6226AB',0,0),
+('CD-62 1338','CD-62 1338','WISE J205138.77-622545.8',0,0),
+('CD-62 1338','CD-62 1338','WISEA J205138.84-622546.0',0,0),
 ('CD-64 1208','CD-64 1208','** BIL 4',0,0),
 ('CD-64 1208','CD-64 1208','** SKF 105B',0,0),
 ('CD-64 1208','CD-64 1208','1RXS J184538.1-645144',0,0),
@@ -15541,8 +15610,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('CD-68 47','CD-68 47','CPD-68 41',0,0),
 ('CD-68 47','CD-68 47','Gaia DR2 4704272495284592512',0,0),
 ('CD-68 47','CD-68 47','Gaia DR3 4704272495284592512',0,0),
-('CD-68 47','CD-68 47','GCRV 21446',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('CD-68 47','CD-68 47','GCRV 21446',0,0),
 ('CD-68 47','CD-68 47','GEN# -0.06800041',0,0),
 ('CD-68 47','CD-68 47','GJ 54',0,0),
 ('CD-68 47','CD-68 47','HIC 5496',0,0),
@@ -15917,6 +15985,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('G 157-77','G 157-77','NLTT 57290',0,0),
 ('G 157-77','G 157-77','PLX 5703.11',0,0),
 ('G 157-77','G 157-77','PM J23351-0223',0,0),
+('G 157-77','G 157-77','TIC 471016474',0,0),
 ('G 157-77','G 157-77','UCAC4 439-123945',0,0),
 ('G 157-77','G 157-77','USNO 474',0,0),
 ('G 157-77','G 157-77','WISEA J233511.02-022329.7',0,0),
@@ -15973,7 +16042,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('G 158-50','G 158-50','TIC 12862728',0,0),
 ('G 158-50','G 158-50','TYC 5839-1083-1',0,0),
 ('G 158-50','G 158-50','UCAC4 370-000307',0,0),
-('G 158-50','G 158-50','WDS J00155-1608AB',0,0),
+('G 158-50','G 158-50','WDS J00155-1608AB',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('G 158-50','G 158-50','WISEA J001528.52-160808.2',0,0),
 ('G 158-50','G 158-50','Zkh 4',0,0),
 ('G 164-42','G 164-42','** HDS 1830',0,0),
@@ -16042,8 +16112,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('G 184-19','G 184-19','TIC 317177585',0,0),
 ('G 184-19','G 184-19','UCAC4 574-067623',0,0),
 ('G 184-19','G 184-19','USNO-B1.0 1147-00302902',0,0),
-('G 184-19','G 184-19','WDS J18411+2447A',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('G 184-19','G 184-19','WDS J18411+2447A',0,0),
 ('G 184-19','G 184-19','Zkh 278',0,0),
 ('G 192-13','G 192-13','2MASS J06011106+5935508',0,0),
 ('G 192-13','G 192-13','8pc 132.10',0,0),
@@ -16316,6 +16385,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('G 263-10','G 263-10','LSPM J2158+7535',0,0),
 ('G 263-10','G 263-10','LTT 18557',0,0),
 ('G 263-10','G 263-10','MCC 204',0,0),
+('G 263-10','G 263-10','NLTT 51405',0,0),
 ('G 263-10','G 263-10','NLTT 52661',0,0),
 ('G 263-10','G 263-10','PLX 5320',0,0),
 ('G 263-10','G 263-10','PLX 5320.00',0,0),
@@ -16473,7 +16543,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('G 9-38','G 9-38','RX J0858.2+1946',0,0),
 ('G 9-38','G 9-38','StM 115',0,0),
 ('G 9-38','G 9-38','TIC 197251248',0,0),
-('G 9-38','G 9-38','TIC 471012520',0,0),
+('G 9-38','G 9-38','TIC 471012520',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('G 9-38','G 9-38','UCAC3 220-97667',0,0),
 ('G 9-38','G 9-38','UCAC4 549-046199',0,0),
 ('G 9-38','G 9-38','USNO-B1.0 1097-00167487',0,0),
@@ -16543,8 +16614,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 10009','HD 10009','FK5 2109',0,0),
 ('HD 10009','HD 10009','Gaia DR2 2464859126762143616',0,0),
 ('HD 10009','HD 10009','Gaia DR3 2464859126762143616',0,0),
-('HD 10009','HD 10009','GC 1971',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('HD 10009','HD 10009','GC 1971',0,0),
 ('HD 10009','HD 10009','GEN# +1.00010009',0,0),
 ('HD 10009','HD 10009','GSC 05277-02394',0,0),
 ('HD 10009','HD 10009','HD 10009',1,1),
@@ -16974,7 +17044,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 103932','HD 103932','TIC 403802333',0,0),
 ('HD 103932','HD 103932','TYC 6674-576-1',0,0),
 ('HD 103932','HD 103932','UBV 10741',0,0),
-('HD 103932','HD 103932','UBV M 17565',0,0),
+('HD 103932','HD 103932','UBV M 17565',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 103932','HD 103932','uvby98 100103932',0,0),
 ('HD 103932','HD 103932','WEB 10432',0,0),
 ('HD 103932','HD 103932','WISEA J115755.33-274231.9',0,0),
@@ -17044,8 +17115,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 105857','HD 105857','CPD-55 4903',0,0),
 ('HD 105857','HD 105857','Gaia DR1 6072504073402829056',0,0),
 ('HD 105857','HD 105857','Gaia DR2 6072504073402829056',0,0),
-('HD 105857','HD 105857','Gaia DR3 6072504073402829056',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('HD 105857','HD 105857','Gaia DR3 6072504073402829056',0,0),
 ('HD 105857','HD 105857','GC 16637',0,0),
 ('HD 105857','HD 105857','GEN# +1.00105857',0,0),
 ('HD 105857','HD 105857','GSC 08640-00291',0,0),
@@ -17475,7 +17545,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 110833','HD 110833','ASCC 257857',0,0),
 ('HD 110833','HD 110833','BD+52 1650',0,0),
 ('HD 110833','HD 110833','Ci 20 735',0,0),
-('HD 110833','HD 110833','CNS5 3144',0,0),
+('HD 110833','HD 110833','CNS5 3144',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 110833','HD 110833','G 199-36',0,0),
 ('HD 110833','HD 110833','Gaia DR2 1568219729458240128',0,0),
 ('HD 110833','HD 110833','Gaia DR3 1568219729458240128',0,0),
@@ -17545,8 +17616,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 111347','HD 111347','SKY# 23843',0,0),
 ('HD 111347','HD 111347','TIC 165733629',0,0),
 ('HD 111347','HD 111347','TYC 2531-1113-1',0,0),
-('HD 111347','HD 111347','UBV M 18671',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('HD 111347','HD 111347','UBV M 18671',0,0),
 ('HD 111347','HD 111347','uvby98 100111347',0,0),
 ('HD 111347','HD 111347','WISE J124821.96+304602.1',0,0),
 ('HD 111347','HD 111347','WISEA J124821.95+304602.0',0,0),
@@ -17976,7 +18046,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 11507','HD 11507','GJ 79',0,0),
 ('HD 11507','HD 11507','HD 11507',1,1),
 ('HD 11507','HD 11507','HIC 8768',0,0),
-('HD 11507','HD 11507','HIP 8768',0,0),
+('HD 11507','HD 11507','HIP 8768',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 11507','HD 11507','IRAS 01504-2240',0,0),
 ('HD 11507','HD 11507','JP11 549',0,0),
 ('HD 11507','HD 11507','LFT 168',0,0),
@@ -18046,8 +18117,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 115404','HD 115404','GJ 505 A',0,0),
 ('HD 115404','HD 115404','HD 115404',1,1),
 ('HD 115404','HD 115404','HD 115404A',0,0),
-('HD 115404','HD 115404','HIC 64797',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('HD 115404','HD 115404','HIC 64797',0,0),
 ('HD 115404','HD 115404','HIP 64797',0,0),
 ('HD 115404','HD 115404','IDS 13118+1733 A',0,0),
 ('HD 115404','HD 115404','IRAS 13143+1716',0,0),
@@ -18477,7 +18547,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 118926','HD 118926','TYC 4970-1243-1',0,0),
 ('HD 118926','HD 118926','UBV 12236',0,0),
 ('HD 118926','HD 118926','UCAC4 430-057148',0,0),
-('HD 118926','HD 118926','UGP 326',0,0),
+('HD 118926','HD 118926','UGP 326',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 118926','HD 118926','WEB 11761',0,0),
 ('HD 118926','HD 118926','WISEA J134006.86-041104.8',0,0),
 ('HD 118926','HD 118926','YZ 93 4906',0,0),
@@ -18547,8 +18618,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 119530','HD 119530','TYC 9243-306-1',0,0),
 ('HD 11964','HD 11964','** GAL 315A',0,0),
 ('HD 11964','HD 11964','** LDS 60A',0,0),
-('HD 11964','HD 11964','2MASS J01570965-1014323',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('HD 11964','HD 11964','2MASS J01570965-1014323',0,0),
 ('HD 11964','HD 11964','AKARI-IRC-V1 J0157094-101434',0,0),
 ('HD 11964','HD 11964','AP J01570965-1014323',0,0),
 ('HD 11964','HD 11964','BD-10 403',0,0),
@@ -18978,7 +19048,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 122742','HD 122742','SAO 100832',0,0),
 ('HD 122742','HD 122742','SBC9 799',0,0),
 ('HD 122742','HD 122742','SKY# 25747',0,0),
-('HD 122742','HD 122742','SPOCS 588',0,0),
+('HD 122742','HD 122742','SPOCS 588',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 122742','HD 122742','TD1 17224',0,0),
 ('HD 122742','HD 122742','TIC 457880598',0,0),
 ('HD 122742','HD 122742','TYC 904-1278-1',0,0),
@@ -19048,8 +19119,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 1237','HD 1237','HD 1237',1,1),
 ('HD 1237','HD 1237','HD 1237A',0,0),
 ('HD 1237','HD 1237','HIC 1292',0,0),
-('HD 1237','HD 1237','HIP 1292',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('HD 1237','HD 1237','HIP 1292',0,0),
 ('HD 1237','HD 1237','IRAS 00140-8007',0,0),
 ('HD 1237','HD 1237','LTT 127',0,0),
 ('HD 1237','HD 1237','NLTT 824',0,0),
@@ -19479,7 +19549,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 128311','HD 128311','G 66-11',0,0),
 ('HD 128311','HD 128311','Gaia DR2 1176209886733406592',0,0),
 ('HD 128311','HD 128311','Gaia DR3 1176209886733406592',0,0),
-('HD 128311','HD 128311','GC 19679',0,0),
+('HD 128311','HD 128311','GC 19679',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 128311','HD 128311','GEN# +1.00128311',0,0),
 ('HD 128311','HD 128311','GJ 3860',0,0),
 ('HD 128311','HD 128311','GSC 00910-00165',0,0),
@@ -19549,8 +19620,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 129927','HD 129927','PPM 293039',0,0),
 ('HD 129927','HD 129927','TIC 47884213',0,0),
 ('HD 129927','HD 129927','TYC 7297-1363-1',0,0),
-('HD 129927','HD 129927','WDS J14462-3058A',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('HD 129927','HD 129927','WDS J14462-3058A',0,0),
 ('HD 130948','HD 130948','** POT 1A',0,0),
 ('HD 130948','HD 130948','1RXS J145015.4+235449',0,0),
 ('HD 130948','HD 130948','2MASS J14501581+2354424',0,0),
@@ -19980,7 +20050,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 133803','HD 133803','CD-29 11538',0,0),
 ('HD 133803','HD 133803','CPD-29 4094',0,0),
 ('HD 133803','HD 133803','Gaia DR1 6212050515782832512',0,0),
-('HD 133803','HD 133803','Gaia DR2 6212050520082538880',0,0),
+('HD 133803','HD 133803','Gaia DR2 6212050520082538880',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 133803','HD 133803','Gaia DR3 6212050520082538880',0,0),
 ('HD 133803','HD 133803','GEN# +1.00133803',0,0),
 ('HD 133803','HD 133803','GSC 06773-00783',0,0),
@@ -20050,8 +20121,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 134888','HD 134888','HIC 74499',0,0),
 ('HD 134888','HD 134888','HIP 74499',0,0),
 ('HD 134888','HD 134888','PPM 293592',0,0),
-('HD 134888','HD 134888','SAO 206426',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('HD 134888','HD 134888','SAO 206426',0,0),
 ('HD 134888','HD 134888','TIC 76435066',0,0),
 ('HD 134888','HD 134888','TYC 7316-558-1',0,0),
 ('HD 135204','HD 135204','** A 691',0,0),
@@ -20481,7 +20551,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 14082B','HD 14082B','[ZEH2003] RX J0217.4+2844 2',0,0),
 ('HD 14082B','HD 14082B','ADS 1752 B',0,0),
 ('HD 14082B','HD 14082B','AG+28 256',0,0),
-('HD 14082B','HD 14082B','BD+28 382B',0,0),
+('HD 14082B','HD 14082B','BD+28 382B',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 14082B','HD 14082B','CCDM J02174+2845B',0,0),
 ('HD 14082B','HD 14082B','CSI+28 382 2',0,0),
 ('HD 14082B','HD 14082B','Gaia DR1 107774198474602368',0,0),
@@ -20551,8 +20622,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 141272','HD 141272','NSV 20406',0,0),
 ('HD 141272','HD 141272','PLX 3574',0,0),
 ('HD 141272','HD 141272','PLX 3574.00',0,0),
-('HD 141272','HD 141272','PPM 161926',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('HD 141272','HD 141272','PPM 161926',0,0),
 ('HD 141272','HD 141272','RX J1548.1+0134',0,0),
 ('HD 141272','HD 141272','SAO 121196',0,0),
 ('HD 141272','HD 141272','SKY# 28573',0,0),
@@ -20982,7 +21052,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 145554','HD 145554','BD-19 4334',0,0),
 ('HD 145554','HD 145554','CPD-19 5961',0,0),
 ('HD 145554','HD 145554','EPIC 205064383',0,0),
-('HD 145554','HD 145554','Gaia DR1 6245692616655920896',0,0),
+('HD 145554','HD 145554','Gaia DR1 6245692616655920896',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 145554','HD 145554','Gaia DR2 6245692620954228864',0,0),
 ('HD 145554','HD 145554','Gaia DR3 6245692620954228864',0,0),
 ('HD 145554','HD 145554','GEN# +1.00145554',0,0),
@@ -21052,8 +21123,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 145964','HD 145964','YZ 110 6712',0,0),
 ('HD 1461','HD 1461','2MASS J00184182-0803105',0,0),
 ('HD 1461','HD 1461','BD-08 38',0,0),
-('HD 1461','HD 1461','Ci 20 21',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('HD 1461','HD 1461','Ci 20 21',0,0),
 ('HD 1461','HD 1461','CNS5 92',0,0),
 ('HD 1461','HD 1461','Gaia DR2 2430102808294101760',0,0),
 ('HD 1461','HD 1461','Gaia DR3 2430102808294101760',0,0),
@@ -21483,7 +21553,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 15285','HD 15285','IDS 02225+0359 AB',0,0),
 ('HD 15285','HD 15285','IRAS 02251+0412',0,0),
 ('HD 15285','HD 15285','LSPM J0227+0425',0,0),
-('HD 15285','HD 15285','LTT 10825',0,0),
+('HD 15285','HD 15285','LTT 10825',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 15285','HD 15285','MCC 224',0,0),
 ('HD 15285','HD 15285','NLTT 8055',0,0),
 ('HD 15285','HD 15285','PLX 500',0,0),
@@ -21553,8 +21624,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 153701','HD 153701','TYC 1522-921-1',0,0),
 ('HD 153701','HD 153701','uvby98 100153701',0,0),
 ('HD 153701','HD 153701','WISE J170028.63+150935.1',0,0),
-('HD 153701','HD 153701','WISEA J170028.63+150935.0',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('HD 153701','HD 153701','WISEA J170028.63+150935.0',0,0),
 ('HD 153701','HD 153701','YZ 15 6097',0,0),
 ('HD 15407','HD 15407','2MASS J02305064+5532543',0,0),
 ('HD 15407','HD 15407','ADS 1901 A',0,0),
@@ -21984,7 +22054,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 159170','HD 159170','** DRW 60A',0,0),
 ('HD 159170','HD 159170','2MASS J17332984-0544412',0,0),
 ('HD 159170','HD 159170','BD-05 4461',0,0),
-('HD 159170','HD 159170','FK5 3392',0,0),
+('HD 159170','HD 159170','FK5 3392',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 159170','HD 159170','Gaia DR2 4170156100434293120',0,0),
 ('HD 159170','HD 159170','Gaia DR3 4170156100434293120',0,0),
 ('HD 159170','HD 159170','GC 23788',0,0),
@@ -22054,8 +22125,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 159868','HD 159868','SAO 228234',0,0),
 ('HD 159868','HD 159868','SKY# 31880',0,0),
 ('HD 159868','HD 159868','SPOCS 760',0,0),
-('HD 159868','HD 159868','TIC 248320609',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('HD 159868','HD 159868','TIC 248320609',0,0),
 ('HD 159868','HD 159868','TYC 7896-3839-1',0,0),
 ('HD 159868','HD 159868','UBV 14992',0,0),
 ('HD 159868','HD 159868','UBV M 22290',0,0),
@@ -22485,7 +22555,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 166181','HD 166181','SBC7 664',0,0),
 ('HD 166181','HD 166181','SBC9 1028',0,0),
 ('HD 166181','HD 166181','SBC9 2463',0,0),
-('HD 166181','HD 166181','SKY# 32967',0,0),
+('HD 166181','HD 166181','SKY# 32967',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 166181','HD 166181','TIC 1687496434',0,0),
 ('HD 166181','HD 166181','TIC 320959269',0,0),
 ('HD 166181','HD 166181','TYC 2103-705-1',0,0),
@@ -22555,8 +22626,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 166620','HD 166620','CNS5 4496',0,0),
 ('HD 166620','HD 166620','G 205-5',0,0),
 ('HD 166620','HD 166620','Gaia DR2 4610177733290768896',0,0),
-('HD 166620','HD 166620','Gaia DR3 4610177733290768896',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('HD 166620','HD 166620','Gaia DR3 4610177733290768896',0,0),
 ('HD 166620','HD 166620','GC 24778',0,0),
 ('HD 166620','HD 166620','GCRV 10624',0,0),
 ('HD 166620','HD 166620','GEN# +1.00166620',0,0),
@@ -22986,7 +23056,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 173739','HD 173739','NLTT 46947',0,0),
 ('HD 173739','HD 173739','NSV 11288',0,0),
 ('HD 173739','HD 173739','PLX 4330',0,0),
-('HD 173739','HD 173739','PM J18427+5937N',0,0),
+('HD 173739','HD 173739','PM J18427+5937N',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 173739','HD 173739','PPM 36785',0,0),
 ('HD 173739','HD 173739','SAO 31128',0,0),
 ('HD 173739','HD 173739','TIC 359676790',0,0),
@@ -23056,8 +23127,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 174474','HD 174474','CPC 0 17753',0,0),
 ('HD 174474','HD 174474','CPD-48 9971',0,0),
 ('HD 174474','HD 174474','Gaia DR1 6662304375649350272',0,0),
-('HD 174474','HD 174474','Gaia DR2 6662304379947638784',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('HD 174474','HD 174474','Gaia DR2 6662304379947638784',0,0),
 ('HD 174474','HD 174474','Gaia DR3 6662304379947638784',0,0),
 ('HD 174474','HD 174474','GC 25872',0,0),
 ('HD 174474','HD 174474','GCRV 68705',0,0),
@@ -23487,7 +23557,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 181342','HD 181342','YZ 113 13464',0,0),
 ('HD 182678','HD 182678','** HDS 2760',0,0),
 ('HD 182678','HD 182678','2MASS J19262457-1433043',0,0),
-('HD 182678','HD 182678','BD-14 5435',0,0),
+('HD 182678','HD 182678','BD-14 5435',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 182678','HD 182678','CCDM J19264-1433AB',0,0),
 ('HD 182678','HD 182678','Gaia DR2 4184628250440499712',0,0),
 ('HD 182678','HD 182678','Gaia DR3 4184628250440499712',0,0),
@@ -23557,8 +23628,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 183216','HD 183216','PPM 299047',0,0),
 ('HD 183216','HD 183216','SAO 211305',0,0),
 ('HD 183216','HD 183216','SKY# 36305',0,0),
-('HD 183216','HD 183216','SPOCS 3077',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('HD 183216','HD 183216','SPOCS 3077',0,0),
 ('HD 183216','HD 183216','TIC 112995114',0,0),
 ('HD 183216','HD 183216','TYC 7424-2828-1',0,0),
 ('HD 183216','HD 183216','UBV 16512',0,0),
@@ -23988,7 +24058,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 189340','HD 189340','HD 189340',1,1),
 ('HD 189340','HD 189340','HIC 98416',0,0),
 ('HD 189340','HD 189340','HIP 98416',0,0),
-('HD 189340','HD 189340','HR 7637',0,0),
+('HD 189340','HD 189340','HR 7637',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 189340','HD 189340','IDS 19544-1013 AB',0,0),
 ('HD 189340','HD 189340','IRAS 19570-1005',0,0),
 ('HD 189340','HD 189340','LHS 5351a',0,0),
@@ -24058,8 +24129,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 189733','HD 189733','ASCC 807144',0,0),
 ('HD 189733','HD 189733','BD+22 3887',0,0),
 ('HD 189733','HD 189733','CNS5 4952',0,0),
-('HD 189733','HD 189733','EXO 195834+2234.6',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('HD 189733','HD 189733','EXO 195834+2234.6',0,0),
 ('HD 189733','HD 189733','Gaia DR1 1827242811876888960',0,0),
 ('HD 189733','HD 189733','Gaia DR2 1827242816201846144',0,0),
 ('HD 189733','HD 189733','Gaia DR3 1827242816201846144',0,0),
@@ -24489,7 +24559,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 192758','HD 192758','SKY# 38314',0,0),
 ('HD 192758','HD 192758','TD1 26378',0,0),
 ('HD 192758','HD 192758','TIC 129462560',0,0),
-('HD 192758','HD 192758','TYC 7956-1021-1',0,0),
+('HD 192758','HD 192758','TYC 7956-1021-1',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 192758','HD 192758','UBV 17537',0,0),
 ('HD 192758','HD 192758','UBV M 24666',0,0),
 ('HD 192758','HD 192758','uvby98 100192758',0,0),
@@ -24559,8 +24630,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 194640','HD 194640','LFT 1549',0,0),
 ('HD 194640','HD 194640','LHS 3554',0,0),
 ('HD 194640','HD 194640','LPM 740',0,0),
-('HD 194640','HD 194640','LTT 8098',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('HD 194640','HD 194640','LTT 8098',0,0),
 ('HD 194640','HD 194640','NLTT 49277',0,0),
 ('HD 194640','HD 194640','PLX 4864',0,0),
 ('HD 194640','HD 194640','PLX 4864.00',0,0),
@@ -24990,7 +25060,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 199260','HD 199260','GCRV 71630',0,0),
 ('HD 199260','HD 199260','GEN# +1.00199260',0,0),
 ('HD 199260','HD 199260','GJ 811',0,0),
-('HD 199260','HD 199260','HD 199260',1,1),
+('HD 199260','HD 199260','HD 199260',1,1);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 199260','HD 199260','HIC 103389',0,0),
 ('HD 199260','HD 199260','HIP 103389',0,0),
 ('HD 199260','HD 199260','HR 8013',0,0),
@@ -25028,6 +25099,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 199976','HD 199976','HIP 103699',0,0),
 ('HD 199976','HD 199976','IDS 20554-0844 A',0,0),
 ('HD 199976','HD 199976','LTT 8320',0,0),
+('HD 199976','HD 199976','NLTT 50314',0,0),
 ('HD 199976','HD 199976','PLX 5038',0,0),
 ('HD 199976','HD 199976','PLX 5038.00',0,0),
 ('HD 199976','HD 199976','PPM 204716',0,0),
@@ -25060,8 +25132,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 200391','HD 200391','EUVE J2102+27.7',0,0),
 ('HD 200391','HD 200391','Gaia DR1 1845206529773807616',0,0),
 ('HD 200391','HD 200391','Gaia DR2 1845206534070618624',0,0),
-('HD 200391','HD 200391','Gaia DR3 1845206534070618624',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('HD 200391','HD 200391','Gaia DR3 1845206534070618624',0,0),
 ('HD 200391','HD 200391','GCRV 13216',0,0),
 ('HD 200391','HD 200391','GEN# +1.00200391',0,0),
 ('HD 200391','HD 200391','GSC 02180-00611',0,0),
@@ -25490,7 +25561,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 203454','HD 203454','Gaia DR1 1965602675051505920',0,0),
 ('HD 203454','HD 203454','Gaia DR2 1965602679357877504',0,0),
 ('HD 203454','HD 203454','Gaia DR3 1965602679357877504',0,0),
-('HD 203454','HD 203454','GC 29889',0,0),
+('HD 203454','HD 203454','GC 29889',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 203454','HD 203454','GCRV 13431',0,0),
 ('HD 203454','HD 203454','GEN# +1.00203454',0,0),
 ('HD 203454','HD 203454','GSC 03186-01633',0,0),
@@ -25561,8 +25633,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 204961','HD 204961','GCRV 72248',0,0),
 ('HD 204961','HD 204961','GEN# +1.00204961',0,0),
 ('HD 204961','HD 204961','GJ 832',0,0),
-('HD 204961','HD 204961','HD 204961',1,1);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('HD 204961','HD 204961','HD 204961',1,1),
 ('HD 204961','HD 204961','HIC 106440',0,0),
 ('HD 204961','HD 204961','HIP 106440',0,0),
 ('HD 204961','HD 204961','IRAS 21302-4913',0,0),
@@ -25991,7 +26062,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 212330','HD 212330','CPD-58 7954',0,0),
 ('HD 212330','HD 212330','CSI-58 7954 41',0,0),
 ('HD 212330','HD 212330','Gaia DR2 6408551797924824320',0,0),
-('HD 212330','HD 212330','Gaia DR3 6408551802222368384',0,0),
+('HD 212330','HD 212330','Gaia DR3 6408551802222368384',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 212330','HD 212330','GC 31311',0,0),
 ('HD 212330','HD 212330','GCRV 14081',0,0),
 ('HD 212330','HD 212330','GEN# +1.00212330',0,0),
@@ -26062,8 +26134,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 213240','HD 213240','HD 213240',1,1),
 ('HD 213240','HD 213240','HIC 111143',0,0),
 ('HD 213240','HD 213240','HIP 111143',0,0),
-('HD 213240','HD 213240','IDS 22249-4956 A',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('HD 213240','HD 213240','IDS 22249-4956 A',0,0),
 ('HD 213240','HD 213240','LTT 9047',0,0),
 ('HD 213240','HD 213240','NLTT 54030',0,0),
 ('HD 213240','HD 213240','PLX 5440.1',0,0),
@@ -26492,7 +26563,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 218340','HD 218340','Gaia DR2 6393744472971218048',0,0),
 ('HD 218340','HD 218340','Gaia DR3 6393744472971218048',0,0),
 ('HD 218340','HD 218340','GSC 09128-00979',0,0),
-('HD 218340','HD 218340','HD 218340',1,1),
+('HD 218340','HD 218340','HD 218340',1,1);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 218340','HD 218340','HIC 114236',0,0),
 ('HD 218340','HD 218340','HIP 114236',0,0),
 ('HD 218340','HD 218340','PPM 366257',0,0),
@@ -26563,8 +26635,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 219482','HD 219482','** EHR 20A',0,0),
 ('HD 219482','HD 219482','1RXS J231657.9-620006',0,0),
 ('HD 219482','HD 219482','2MASS J23165765-6200043',0,0),
-('HD 219482','HD 219482','AKARI-IRC-V1 J2316579-620004',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('HD 219482','HD 219482','AKARI-IRC-V1 J2316579-620004',0,0),
 ('HD 219482','HD 219482','CD-62 1444',0,0),
 ('HD 219482','HD 219482','CNS5 5732',0,0),
 ('HD 219482','HD 219482','CPC 20.1 6873',0,0),
@@ -26993,7 +27064,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 225213','HD 225213','Ci 20 3',0,0),
 ('HD 225213','HD 225213','CNS5 19',0,0),
 ('HD 225213','HD 225213','CPC 18 15',0,0),
-('HD 225213','HD 225213','CPD-37 9435',0,0),
+('HD 225213','HD 225213','CPD-37 9435',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 225213','HD 225213','G 267-25',0,0),
 ('HD 225213','HD 225213','Gaia DR2 2306965202564506752',0,0),
 ('HD 225213','HD 225213','Gaia DR3 2306965202564744064',0,0),
@@ -27064,8 +27136,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 23079','HD 23079','CPC 19 1120',0,0),
 ('HD 23079','HD 23079','CPD-53 594',0,0),
 ('HD 23079','HD 23079','Gaia DR1 4733035234134870656',0,0),
-('HD 23079','HD 23079','Gaia DR2 4733035238430992768',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('HD 23079','HD 23079','Gaia DR2 4733035238430992768',0,0),
 ('HD 23079','HD 23079','Gaia DR3 4733035238430992768',0,0),
 ('HD 23079','HD 23079','GC 4401',0,0),
 ('HD 23079','HD 23079','GEN# +1.00023079',0,0),
@@ -27263,6 +27334,41 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 23484','HD 23484','uvby98 100023484',0,0),
 ('HD 23484','HD 23484','WEB 3300',0,0),
 ('HD 23484','HD 23484','WISEA J034409.36-381651.4',0,0),
+('HD 23514','HD 23514','** RDR 2A',0,0),
+('HD 23514','HD 23514','2MASS J03463839+2255112',0,0),
+('HD 23514','HD 23514','[KSP2003] G167.3844-24.4614',0,0),
+('HD 23514','HD 23514','[KSP2003] J034637.54+225515.6',0,0),
+('HD 23514','HD 23514','AG+22 346',0,0),
+('HD 23514','HD 23514','AKARI-IRC-V1 J0346384+225511',0,0),
+('HD 23514','HD 23514','AP J03463839+2255112',0,0),
+('HD 23514','HD 23514','BD+22 550',0,0),
+('HD 23514','HD 23514','Cl Melotte 22 1132',0,0),
+('HD 23514','HD 23514','Cl* Melotte 22 HII 1132',0,0),
+('HD 23514','HD 23514','Cl* Melotte 22 SSHJ F210',0,0),
+('HD 23514','HD 23514','Cl* Melotte 22 TRU S94 y',0,0),
+('HD 23514','HD 23514','DANCe J03463840+2255112',0,0),
+('HD 23514','HD 23514','EPIC 210996505',0,0),
+('HD 23514','HD 23514','Gaia DR1 64808204638390912',0,0),
+('HD 23514','HD 23514','Gaia DR2 64808204638390912',0,0),
+('HD 23514','HD 23514','Gaia DR3 64808204638390912',0,0),
+('HD 23514','HD 23514','GCRV 2119',0,0),
+('HD 23514','HD 23514','GEN# +5.20221132',0,0),
+('HD 23514','HD 23514','GSC 01800-01574',0,0),
+('HD 23514','HD 23514','HD 23514',1,1),
+('HD 23514','HD 23514','JP11 4654',0,0),
+('HD 23514','HD 23514','MSX6C G167.3844-24.4614',0,0),
+('HD 23514','HD 23514','PPM 92867',0,0),
+('HD 23514','HD 23514','ROT 3769',0,0),
+('HD 23514','HD 23514','SAO 76178',0,0),
+('HD 23514','HD 23514','TIC 61145611',0,0),
+('HD 23514','HD 23514','TYC 1800-1574-1',0,0),
+('HD 23514','HD 23514','UBV 3612',0,0),
+('HD 23514','HD 23514','UBV M 41067',0,0),
+('HD 23514','HD 23514','uvby98 520221132',0,0),
+('HD 23514','HD 23514','WDS J03466+2255A',0,0),
+('HD 23514','HD 23514','WEB 3359',0,0),
+('HD 23514','HD 23514','WISEA J034638.40+225510.7',0,0),
+('HD 23514','HD 23514','YZ 22 1157',0,0),
 ('HD 23586','HD 23586','2MASS J03465558+1817022',0,0),
 ('HD 23586','HD 23586','AG+18 289',0,0),
 ('HD 23586','HD 23586','AGKR 3330',0,0),
@@ -27459,7 +27565,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 2475','HD 2475','WDS J00284-2020AB',0,0),
 ('HD 2475','HD 2475','WEB 416',0,0),
 ('HD 2475','HD 2475','WISE J002820.99-202007.2',0,0),
-('HD 2475','HD 2475','WISEA J002821.00-202007.3',0,0),
+('HD 2475','HD 2475','WISEA J002821.00-202007.3',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 2475','HD 2475','YZ 110 106',0,0),
 ('HD 24817','HD 24817','2MASS J03570171+0602238',0,0),
 ('HD 24817','HD 24817','AG+05 414',0,0),
@@ -27565,8 +27672,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 265866','HD 265866','LTT 11941',0,0),
 ('HD 265866','HD 265866','MCC 482',0,0),
 ('HD 265866','HD 265866','NLTT 17147',0,0),
-('HD 265866','HD 265866','PLX 1609',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('HD 265866','HD 265866','PLX 1609',0,0),
 ('HD 265866','HD 265866','PLX 1609.00',0,0),
 ('HD 265866','HD 265866','PM J06548+3316',0,0),
 ('HD 265866','HD 265866','StKM 2-440',0,0),
@@ -27960,7 +28066,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 30562','HD 30562','RAVE J044836.4-054027',0,0),
 ('HD 30562','HD 30562','SAO 131504',0,0),
 ('HD 30562','HD 30562','SKY# 7467',0,0),
-('HD 30562','HD 30562','SPOCS 228',0,0),
+('HD 30562','HD 30562','SPOCS 228',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 30562','HD 30562','TD1 3574',0,0),
 ('HD 30562','HD 30562','TIC 176379354',0,0),
 ('HD 30562','HD 30562','TYC 4748-1630-1',0,0),
@@ -28066,8 +28173,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 31925','HD 31925','TD1 3819',0,0),
 ('HD 31925','HD 31925','TIC 316919585',0,0),
 ('HD 31925','HD 31925','UBV 4805',0,0),
-('HD 31925','HD 31925','UCAC4 369-006585',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('HD 31925','HD 31925','UCAC4 369-006585',0,0),
 ('HD 31925','HD 31925','uvby98 100031925',0,0),
 ('HD 31925','HD 31925','WDS J04590-1623AB',0,0),
 ('HD 31925','HD 31925','WEB 4494',0,0),
@@ -28461,7 +28567,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 3443','HD 3443','CCDM J00373-2446AB',0,0),
 ('HD 3443','HD 3443','CD-25 225',0,0),
 ('HD 3443','HD 3443','Ci 20 39',0,0),
-('HD 3443','HD 3443','CNS5 180',0,0),
+('HD 3443','HD 3443','CNS5 180',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 3443','HD 3443','CPD-25 64',0,0),
 ('HD 3443','HD 3443','CSI-25 225 21',0,0),
 ('HD 3443','HD 3443','EGM 252',0,0),
@@ -28567,8 +28674,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 35416','HD 35416','HIP 25183',0,0),
 ('HD 35416','HD 35416','IDS 05195-3150 A',0,0),
 ('HD 35416','HD 35416','NBP 62',0,0),
-('HD 35416','HD 35416','PPM 281383',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('HD 35416','HD 35416','PPM 281383',0,0),
 ('HD 35416','HD 35416','SAO 195796',0,0),
 ('HD 35416','HD 35416','SKY# 8547',0,0),
 ('HD 35416','HD 35416','TD1 4553',0,0),
@@ -28962,7 +29068,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 38056','HD 38056','N30 1221',0,0),
 ('HD 38056','HD 38056','PPM 281767',0,0),
 ('HD 38056','HD 38056','SAO 196088',0,0),
-('HD 38056','HD 38056','SKY# 9292',0,0),
+('HD 38056','HD 38056','SKY# 9292',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 38056','HD 38056','TD1 5203',0,0),
 ('HD 38056','HD 38056','TIC 140284971',0,0),
 ('HD 38056','HD 38056','TYC 7060-1323-1',0,0),
@@ -29068,8 +29175,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 38529','HD 38529','YZ 0 2812',0,0),
 ('HD 38529','HD 38529','YZ 1 1467',0,0),
 ('HD 38805','HD 38805','2MASS J05464209-3613531',0,0),
-('HD 38805','HD 38805','CD-36 2445',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('HD 38805','HD 38805','CD-36 2445',0,0),
 ('HD 38805','HD 38805','CPC 18 2110',0,0),
 ('HD 38805','HD 38805','CPD-36 794',0,0),
 ('HD 38805','HD 38805','Gaia DR1 2887332171788367744',0,0),
@@ -29463,7 +29569,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 43162','HD 43162','SKY# 10503',0,0),
 ('HD 43162','HD 43162','SPOCS 2663',0,0),
 ('HD 43162','HD 43162','SRS 6921',0,0),
-('HD 43162','HD 43162','TD1 6490',0,0),
+('HD 43162','HD 43162','TD1 6490',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 43162','HD 43162','TIC 124494439',0,0),
 ('HD 43162','HD 43162','TYC 6505-2273-1',0,0),
 ('HD 43162','HD 43162','UBV 6286',0,0),
@@ -29569,8 +29676,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 44775','HD 44775','HD 44775',1,1),
 ('HD 44775','HD 44775','HIC 30291',0,0),
 ('HD 44775','HD 44775','HIP 30291',0,0),
-('HD 44775','HD 44775','PPM 250285',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('HD 44775','HD 44775','PPM 250285',0,0),
 ('HD 44775','HD 44775','SAO 171647',0,0),
 ('HD 44775','HD 44775','TIC 49615022',0,0),
 ('HD 44775','HD 44775','TYC 6518-125-1',0,0),
@@ -29964,7 +30070,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 50571','HD 50571','GEN# +1.00050571',0,0),
 ('HD 50571','HD 50571','GSC 08895-01455',0,0),
 ('HD 50571','HD 50571','HD 50571',1,1),
-('HD 50571','HD 50571','HIC 32775',0,0),
+('HD 50571','HD 50571','HIC 32775',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 50571','HD 50571','HIP 32775',0,0),
 ('HD 50571','HD 50571','HR 2562',0,0),
 ('HD 50571','HD 50571','IRAS 06493-6011',0,0),
@@ -30070,8 +30177,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 51797','HD 51797','uvby98 100051797',0,0),
 ('HD 52265','HD 52265','2MASS J07001803-0522017',0,0),
 ('HD 52265','HD 52265','BD-05 1910',0,0),
-('HD 52265','HD 52265','CoRoT 1426',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('HD 52265','HD 52265','CoRoT 1426',0,0),
 ('HD 52265','HD 52265','Gaia DR1 3101382415424596608',0,0),
 ('HD 52265','HD 52265','Gaia DR2 3101382419728401408',0,0),
 ('HD 52265','HD 52265','Gaia DR3 3101382419728401408',0,0),
@@ -30465,7 +30571,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 59507','HD 59507','2MASS J07315563+3853459',0,0),
 ('HD 59507','HD 59507','AG+39 898',0,0),
 ('HD 59507','HD 59507','BD+39 1958',0,0),
-('HD 59507','HD 59507','Gaia DR1 899412537430016896',0,0),
+('HD 59507','HD 59507','Gaia DR1 899412537430016896',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 59507','HD 59507','Gaia DR2 899412537430016896',0,0),
 ('HD 59507','HD 59507','Gaia DR3 899412541726379520',0,0),
 ('HD 59507','HD 59507','GC 10061',0,0),
@@ -30571,8 +30678,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 60737','HD 60737','GSC 03409-02071',0,0),
 ('HD 60737','HD 60737','HD 60737',1,1),
 ('HD 60737','HD 60737','HIC 37170',0,0),
-('HD 60737','HD 60737','HIP 37170',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('HD 60737','HD 60737','HIP 37170',0,0),
 ('HD 60737','HD 60737','LSPM J0738+4744',0,0),
 ('HD 60737','HD 60737','PPM 50012',0,0),
 ('HD 60737','HD 60737','SAO 41897',0,0),
@@ -30966,7 +31072,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 71043','HD 71043','HD 71043',1,1),
 ('HD 71043','HD 71043','HIC 41081',0,0),
 ('HD 71043','HD 71043','HIP 41081',0,0),
-('HD 71043','HD 71043','HR 3300',0,0),
+('HD 71043','HD 71043','HR 3300',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 71043','HD 71043','PPM 336864',0,0),
 ('HD 71043','HD 71043','SAO 235933',0,0),
 ('HD 71043','HD 71043','SKY# 15919',0,0),
@@ -31072,8 +31179,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 72660','HD 72660','HIP 42028',0,0),
 ('HD 72660','HD 72660','HR 3383',0,0),
 ('HD 72660','HD 72660','PMC 90-93 1277',0,0),
-('HD 72660','HD 72660','PPM 177501',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('HD 72660','HD 72660','PPM 177501',0,0),
 ('HD 72660','HD 72660','Renson 20145',0,0),
 ('HD 72660','HD 72660','SAO 136044',0,0),
 ('HD 72660','HD 72660','SKY# 16352',0,0),
@@ -31467,7 +31573,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 79210','HD 79210','PPM 32059',0,0),
 ('HD 79210','HD 79210','SAO 27178',0,0),
 ('HD 79210','HD 79210','SKY# 17822',0,0),
-('HD 79210','HD 79210','StKM 2-551',0,0),
+('HD 79210','HD 79210','StKM 2-551',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 79210','HD 79210','TIC 251078595',0,0),
 ('HD 79210','HD 79210','TYC 3806-1814-1',0,0),
 ('HD 79210','HD 79210','UBV 8824',0,0),
@@ -31573,8 +31680,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 7931','HD 7931','GSC 06427-01018',0,0),
 ('HD 7931','HD 7931','HD 7931',1,1),
 ('HD 7931','HD 7931','HIC 6116',0,0),
-('HD 7931','HD 7931','HIP 6116',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('HD 7931','HD 7931','HIP 6116',0,0),
 ('HD 7931','HD 7931','PPM 243812',0,0),
 ('HD 7931','HD 7931','SAO 166944',0,0),
 ('HD 7931','HD 7931','SKY# 1976',0,0),
@@ -31698,6 +31804,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 81809','HD 81809','IDS 09228-0538 AB',0,0),
 ('HD 81809','HD 81809','IRAS 09252-0551',0,0),
 ('HD 81809','HD 81809','LTT 3482',0,0),
+('HD 81809','HD 81809','NLTT 21812',0,0),
 ('HD 81809','HD 81809','PLX 2250',0,0),
 ('HD 81809','HD 81809','PPM 192396',0,0),
 ('HD 81809','HD 81809','ROT 1472',0,0),
@@ -31967,7 +32074,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 85512','HD 85512','CD-42 5678',0,0),
 ('HD 85512','HD 85512','Ci 20 551',0,0),
 ('HD 85512','HD 85512','CNS5 2433',0,0),
-('HD 85512','HD 85512','CPC 0 7868',0,0),
+('HD 85512','HD 85512','CPC 0 7868',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 85512','HD 85512','CPD-42 4101',0,0),
 ('HD 85512','HD 85512','Gaia DR1 5412947076991921280',0,0),
 ('HD 85512','HD 85512','Gaia DR2 5412947081287925504',0,0),
@@ -32074,8 +32182,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 8673','HD 8673','** WSI 96A',0,0),
 ('HD 8673','HD 8673','1RXS J012609.5+343445',0,0),
 ('HD 8673','HD 8673','2MASS J01260875+3434471',0,0),
-('HD 8673','HD 8673','AG+34 132',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('HD 8673','HD 8673','AG+34 132',0,0),
 ('HD 8673','HD 8673','AGKR 1224',0,0),
 ('HD 8673','HD 8673','ASCC 552644',0,0),
 ('HD 8673','HD 8673','BD+33 228',0,0),
@@ -32468,7 +32575,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 90089','HD 90089','GJ 392.1',0,0),
 ('HD 90089','HD 90089','GJ 9330',0,0),
 ('HD 90089','HD 90089','GSC 04632-02151',0,0),
-('HD 90089','HD 90089','HD 90089',1,1),
+('HD 90089','HD 90089','HD 90089',1,1);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 90089','HD 90089','HIC 51502',0,0),
 ('HD 90089','HD 90089','HIP 51502',0,0),
 ('HD 90089','HD 90089','HR 4084',0,0),
@@ -32575,8 +32683,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 91312','HD 91312','GSC 03005-01206',0,0),
 ('HD 91312','HD 91312','HD 91312',1,1),
 ('HD 91312','HD 91312','HIC 51658',0,0),
-('HD 91312','HD 91312','HIP 51658',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('HD 91312','HD 91312','HIP 51658',0,0),
 ('HD 91312','HD 91312','HR 4132',0,0),
 ('HD 91312','HD 91312','IDS 10274+4056 A',0,0),
 ('HD 91312','HD 91312','IRAS 10303+4040',0,0),
@@ -32969,7 +33076,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 97101B','HD 97101B','Karmn J11110+304W',0,0),
 ('HD 97101B','HD 97101B','LFT 768',0,0),
 ('HD 97101B','HD 97101B','LHS 2366',0,0),
-('HD 97101B','HD 97101B','LSPM J1111+3026W',0,0),
+('HD 97101B','HD 97101B','LSPM J1111+3026W',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 97101B','HD 97101B','LTT 13010',0,0),
 ('HD 97101B','HD 97101B','NLTT 26531',0,0),
 ('HD 97101B','HD 97101B','PM J11110+3026W',0,0),
@@ -33076,8 +33184,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 98712','HD 98712','IRAS 11189-2010',0,0),
 ('HD 98712','HD 98712','IRAS F11189-2010',0,0),
 ('HD 98712','HD 98712','MCC 608',0,0),
-('HD 98712','HD 98712','PM J11214-2027',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('HD 98712','HD 98712','PM J11214-2027',0,0),
 ('HD 98712','HD 98712','PPM 258886',0,0),
 ('HD 98712','HD 98712','RAVE J112126.6-202713',0,0),
 ('HD 98712','HD 98712','RAVE J112126.6-202714',0,0),
@@ -33104,6 +33211,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('HD 99565','HD 99565','HIP 55875',0,0),
 ('HD 99565','HD 99565','IDS 11222-1506 AB',0,0),
 ('HD 99565','HD 99565','LTT 4232',0,0),
+('HD 99565','HD 99565','NLTT 27422',0,0),
 ('HD 99565','HD 99565','PPM 224420',0,0),
 ('HD 99565','HD 99565','SAO 156686',0,0),
 ('HD 99565','HD 99565','SKY# 21741',0,0),
@@ -33469,7 +33577,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('L 675-81','L 675-81','LHS 2037',0,0),
 ('L 675-81','L 675-81','LP 844-8',0,0),
 ('L 675-81','L 675-81','LPM 296',0,0),
-('L 675-81','L 675-81','LTT 3215',0,0),
+('L 675-81','L 675-81','LTT 3215',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('L 675-81','L 675-81','NLTT 20047',0,0),
 ('L 675-81','L 675-81','PLX 2076.1',0,0),
 ('L 675-81','L 675-81','PLX 2076.10',0,0),
@@ -33577,8 +33686,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('LP 656-38','LP 656-38','PM J05019-0656',0,0),
 ('LP 656-38','LP 656-38','RAVE J050157.5-065646',0,0),
 ('LP 656-38','LP 656-38','TIC 43605290',0,0),
-('LP 656-38','LP 656-38','TIC 471012347',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('LP 656-38','LP 656-38','TIC 471012347',0,0),
 ('LP 656-38','LP 656-38','UCAC3 167-17522',0,0),
 ('LP 656-38','LP 656-38','UCAC4 416-007809',0,0),
 ('LP 656-38','LP 656-38','WISEA J050157.03-065651.8',0,0),
@@ -33695,6 +33803,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('LP 914-54','LP 914-54','LP 914-54',1,1),
 ('LP 914-54','LP 914-54','NLTT 38829',0,0),
 ('LP 914-54','LP 914-54','PLX 3372.03',0,0),
+('LP 914-54','LP 914-54','TIC 471012770',0,0),
 ('LP 914-54','LP 914-54','WISEA J145637.87-280957.3',0,0),
 ('MCC 499','MCC 499','2MASS J07352188+5450590',0,0),
 ('MCC 499','MCC 499','[RHG95] 1193',0,0),
@@ -33969,7 +34078,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('Ross 248','Ross 248','[RHG95] 3743',0,0),
 ('Ross 248','Ross 248','ASCC 451737',0,0),
 ('Ross 248','Ross 248','Ci 20 1445',0,0),
-('Ross 248','Ross 248','CNS5 5844',0,0),
+('Ross 248','Ross 248','CNS5 5844',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('Ross 248','Ross 248','CSI+43-23394',0,0),
 ('Ross 248','Ross 248','CSI+43-23394 1',0,0),
 ('Ross 248','Ross 248','CSV 5777',0,0),
@@ -34078,8 +34188,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('Ross 619','Ross 619','Karmn J08119+087',0,0),
 ('Ross 619','Ross 619','LFT 569',0,0),
 ('Ross 619','Ross 619','LHS 35',0,0),
-('Ross 619','Ross 619','LSPM J0811+0846',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('Ross 619','Ross 619','LSPM J0811+0846',0,0),
 ('Ross 619','Ross 619','LTT 12146',0,0),
 ('Ross 619','Ross 619','NLTT 19094',0,0),
 ('Ross 619','Ross 619','PLX 1942',0,0),
@@ -34470,7 +34579,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('V* AD Leo','V* AD Leo','Ci 18 1244',0,0),
 ('V* AD Leo','V* AD Leo','Ci 20 574',0,0),
 ('V* AD Leo','V* AD Leo','CNS5 2533',0,0),
-('V* AD Leo','V* AD Leo','EUVE J1019+19.8',0,0),
+('V* AD Leo','V* AD Leo','EUVE J1019+19.8',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('V* AD Leo','V* AD Leo','EXO 1016.8+2007',0,0),
 ('V* AD Leo','V* AD Leo','G 54-23',0,0),
 ('V* AD Leo','V* AD Leo','Gaia DR2 625453654702751872',0,0),
@@ -34579,8 +34689,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('V* AG Dor','V* AG Dor','RBS 510',0,0),
 ('V* AG Dor','V* AG Dor','SAO 233401',0,0),
 ('V* AG Dor','V* AG Dor','SBC9 1954',0,0),
-('V* AG Dor','V* AG Dor','TIC 219218697',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('V* AG Dor','V* AG Dor','TIC 219218697',0,0),
 ('V* AG Dor','V* AG Dor','TIC 685356872',0,0),
 ('V* AG Dor','V* AG Dor','TYC 8501-80-1',0,0),
 ('V* AG Dor','V* AG Dor','uvby98 100026354',0,0),
@@ -34971,7 +35080,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('V* BK Psc','V* BK Psc','ASAS J003942+1039.2',0,0),
 ('V* BK Psc','V* BK Psc','ASCC 914297',0,0),
 ('V* BK Psc','V* BK Psc','BD+09 73',0,0),
-('V* BK Psc','V* BK Psc','Ci 20 43',0,0),
+('V* BK Psc','V* BK Psc','Ci 20 43',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('V* BK Psc','V* BK Psc','G 1-10',0,0),
 ('V* BK Psc','V* BK Psc','G 32-39',0,0),
 ('V* BK Psc','V* BK Psc','Gaia DR1 2750568146657084800',0,0),
@@ -35080,8 +35190,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('V* BV Phe','V* BV Phe','HIP 4328',0,0),
 ('V* BV Phe','V* BV Phe','L 220-80',0,0),
 ('V* BV Phe','V* BV Phe','LTT 523',0,0),
-('V* BV Phe','V* BV Phe','NLTT 3075',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('V* BV Phe','V* BV Phe','NLTT 3075',0,0),
 ('V* BV Phe','V* BV Phe','NSV 348',0,0),
 ('V* BV Phe','V* BV Phe','PLX 187',0,0),
 ('V* BV Phe','V* BV Phe','PLX 187.00',0,0),
@@ -35472,7 +35581,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('V* DY Leo','V* DY Leo','TIC 377041106',0,0),
 ('V* DY Leo','V* DY Leo','TYC 831-1479-1',0,0),
 ('V* DY Leo','V* DY Leo','UCAC2 35754681',0,0),
-('V* DY Leo','V* DY Leo','USNO-B1.0 1011-00178731',0,0),
+('V* DY Leo','V* DY Leo','USNO-B1.0 1011-00178731',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('V* DY Leo','V* DY Leo','uvby98 100085091',0,0),
 ('V* DY Leo','V* DY Leo','V* DY Leo',1,1),
 ('V* DY Leo','V* DY Leo','WEB 9000',0,0),
@@ -35581,8 +35691,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('V* EO Cha','V* EO Cha','ASAS J084432-7846.6',0,0),
 ('V* EO Cha','V* EO Cha','Gaia DR2 5209135352491538432',0,0),
 ('V* EO Cha','V* EO Cha','Gaia DR3 5209135352491538432',0,0),
-('V* EO Cha','V* EO Cha','GSC 09403-01279',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('V* EO Cha','V* EO Cha','GSC 09403-01279',0,0),
 ('V* EO Cha','V* EO Cha','RECX 10',0,0),
 ('V* EO Cha','V* EO Cha','RX J0844.5-7846',0,0),
 ('V* EO Cha','V* EO Cha','RX J0844.8-7846',0,0),
@@ -35973,7 +36082,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('V* HZ Aqr','V* HZ Aqr','CCABS 148',0,0),
 ('V* HZ Aqr','V* HZ Aqr','CCDM J21322+0014A',0,0),
 ('V* HZ Aqr','V* HZ Aqr','Ci 18 2800',0,0),
-('V* HZ Aqr','V* HZ Aqr','Ci 20 1289',0,0),
+('V* HZ Aqr','V* HZ Aqr','Ci 20 1289',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('V* HZ Aqr','V* HZ Aqr','CSI-00 4234 1',0,0),
 ('V* HZ Aqr','V* HZ Aqr','EUVE J2132+00.2',0,0),
 ('V* HZ Aqr','V* HZ Aqr','G 26-9',0,0),
@@ -36082,8 +36192,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('V* KT Peg','V* KT Peg','2MASS J23393093+2814470',0,0),
 ('V* KT Peg','V* KT Peg','[ZEH2003] RX J2339.5+2814 1',0,0),
 ('V* KT Peg','V* KT Peg','AG+27 2774',0,0),
-('V* KT Peg','V* KT Peg','AGKR 21175',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('V* KT Peg','V* KT Peg','AGKR 21175',0,0),
 ('V* KT Peg','V* KT Peg','ASCC 738137',0,0),
 ('V* KT Peg','V* KT Peg','BD+27 4588',0,0),
 ('V* KT Peg','V* KT Peg','CABS 205',0,0),
@@ -36474,7 +36583,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('V* UX Ari','V* UX Ari','2XMM J032635.3+284251',0,0),
 ('V* UX Ari','V* UX Ari','3A 0322+277',0,0),
 ('V* UX Ari','V* UX Ari','87GB 032335.1+283253',0,0),
-('V* UX Ari','V* UX Ari','[BSF97] J032635.3+284255',0,0),
+('V* UX Ari','V* UX Ari','[BSF97] J032635.3+284255',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('V* UX Ari','V* UX Ari','[LH98] 66',0,0),
 ('V* UX Ari','V* UX Ari','AG+28 359',0,0),
 ('V* UX Ari','V* UX Ari','AGKR 3031',0,0),
@@ -36583,8 +36693,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('V* V1069 Tau','V* V1069 Tau','LAMOST J041851.70+172316.5',0,0),
 ('V* V1069 Tau','V* V1069 Tau','LAMOST J041851.70+172316.7',0,0),
 ('V* V1069 Tau','V* V1069 Tau','NTTS 041559+1716',0,0),
-('V* V1069 Tau','V* V1069 Tau','SSTc2d J041851.7+172317',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('V* V1069 Tau','V* V1069 Tau','SSTc2d J041851.7+172317',0,0),
 ('V* V1069 Tau','V* V1069 Tau','TAP 26',0,0),
 ('V* V1069 Tau','V* V1069 Tau','TIC 435907158',0,0),
 ('V* V1069 Tau','V* V1069 Tau','UCAC4 537-008293',0,0),
@@ -36975,7 +37084,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('V* V1320 Tau','V* V1320 Tau','GBS-VLA J043114.45+271017.6',0,0),
 ('V* V1320 Tau','V* V1320 Tau','GSC 01837-00326',0,0),
 ('V* V1320 Tau','V* V1320 Tau','JH 56',0,0),
-('V* V1320 Tau','V* V1320 Tau','SSTtau 043114.4+271017',0,0),
+('V* V1320 Tau','V* V1320 Tau','SSTtau 043114.4+271017',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('V* V1320 Tau','V* V1320 Tau','TIC 268283585',0,0),
 ('V* V1320 Tau','V* V1320 Tau','V* V1320 Tau',1,1),
 ('V* V1320 Tau','V* V1320 Tau','WISE J043114.44+271017.7',0,0),
@@ -37084,8 +37194,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('V* V419 Hya','V* V419 Hya','GSC 06645-00338',0,0),
 ('V* V419 Hya','V* V419 Hya','HD 92945',0,0),
 ('V* V419 Hya','V* V419 Hya','HIC 52462',0,0),
-('V* V419 Hya','V* V419 Hya','HIP 52462',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('V* V419 Hya','V* V419 Hya','HIP 52462',0,0),
 ('V* V419 Hya','V* V419 Hya','LTT 3932',0,0),
 ('V* V419 Hya','V* V419 Hya','NLTT 25167',0,0),
 ('V* V419 Hya','V* V419 Hya','PPM 258065',0,0),
@@ -37476,7 +37585,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('V* WZ Ari','V* WZ Ari','TYC 1787-616-1',0,0),
 ('V* WZ Ari','V* WZ Ari','uvby98 100019485',0,0),
 ('V* WZ Ari','V* WZ Ari','V* WZ Ari',1,1),
-('V* WZ Ari','V* WZ Ari','YZ 0 409',0,0),
+('V* WZ Ari','V* WZ Ari','YZ 0 409',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('V* WZ Ari','V* WZ Ari','YZ 25 914',0,0),
 ('V* XY UMa','V* XY UMa','1RXS J090956.8+542907',0,0),
 ('V* XY UMa','V* XY UMa','1WGA J0909.9+5429',0,0),
@@ -37585,8 +37695,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('V* YZ Cet','V* YZ Cet','CNS5 334',0,0),
 ('V* YZ Cet','V* YZ Cet','CSI-17-01099',0,0),
 ('V* YZ Cet','V* YZ Cet','CSS 25',0,0),
-('V* YZ Cet','V* YZ Cet','G 268-135',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('V* YZ Cet','V* YZ Cet','G 268-135',0,0),
 ('V* YZ Cet','V* YZ Cet','Gaia DR2 2358524597030794112',0,0),
 ('V* YZ Cet','V* YZ Cet','Gaia DR3 2358524597030794112',0,0),
 ('V* YZ Cet','V* YZ Cet','GCRV 26152',0,0),
@@ -37977,7 +38086,8 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('Wolf 920','Wolf 920','PM J21272-0650',0,0),
 ('Wolf 920','Wolf 920','StKM 1-1894',0,0),
 ('Wolf 920','Wolf 920','StKM 2-1522',0,0),
-('Wolf 920','Wolf 920','TIC 187416457',0,0),
+('Wolf 920','Wolf 920','TIC 187416457',0,0);
+INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('Wolf 920','Wolf 920','TYC 5207-455-1',0,0),
 ('Wolf 920','Wolf 920','UBV M 43026',0,0),
 ('Wolf 920','Wolf 920','UCAC4 416-147785',0,0),
@@ -38086,8 +38196,7 @@ INSERT INTO `tldr_pacs_simbad_ids` VALUES
 ('[BLH2002] KPNO-Tau 1','[BLH2002] KPNO-Tau 1','SSTtau 041514.7+280009',0,0),
 ('[BLH2002] KPNO-Tau 1','[BLH2002] KPNO-Tau 1','TIC 56656265',0,0),
 ('[BLH2002] KPNO-Tau 1','[BLH2002] KPNO-Tau 1','UGCS J041514.72+280009.3',0,0),
-('[BLH2002] KPNO-Tau 1','[BLH2002] KPNO-Tau 1','WISE J041514.72+280009.2',0,0);
-INSERT INTO `tldr_pacs_simbad_ids` VALUES
+('[BLH2002] KPNO-Tau 1','[BLH2002] KPNO-Tau 1','WISE J041514.72+280009.2',0,0),
 ('[BLH2002] KPNO-Tau 1','[BLH2002] KPNO-Tau 1','WISEA J041514.72+280009.1',0,0),
 ('[BLH2002] KPNO-Tau 11','[BLH2002] KPNO-Tau 11','2MASS J04183030+2743208',0,0),
 ('[BLH2002] KPNO-Tau 11','[BLH2002] KPNO-Tau 11','2MASSs J0418302+274320',0,0),

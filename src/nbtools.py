@@ -25,6 +25,15 @@ from config import (  # noqa: E402,F401
 )
 from psf_calibration import PSF_APER_CORRECTION, adopted_source_flux  # noqa: E402,F401
 
+__all__ = [
+    "WAVS", "SAMPLE_FLAGS", "FOCUS_FLAGS", "COLOR_CORRECTION", "MIPS_EFF_WAV",
+    "PSF_APER_CORRECTION", "adopted_source_flux", "DEFAULT_APRAD", "DB_PATH",
+    "DEBRIS_DB", "nmad", "median_ci", "rsig", "angular_sep_arcsec",
+    "pct_diff", "flux_snr", "rolling_median", "connect_ro",
+    "is_xn_source_name", "merged_catalog", "sed_summary", "debris_catalog",
+    "source_simbad_map", "load_fit_sources",
+]
+
 # Absolute so notebooks resolve the DB regardless of their working directory.
 DB_PATH = str(Path(__file__).resolve().parent.parent / "databases" / "herscheldb.sqlite")
 DEBRIS_DB = str(Path(__file__).resolve().parent.parent / "databases" / "external" / "debris_fulldepth.sqlite")
@@ -126,19 +135,23 @@ def is_xn_source_name(name) -> bool:
     return re.fullmatch(r".+X\d+", str(name).strip()) is not None
 
 
-def merged_catalog(db: str = DB_PATH, classes=SAMPLE_FLAGS) -> pd.DataFrame:
+def merged_catalog(db: str = DB_PATH, classes=SAMPLE_FLAGS,
+                   exclude_obsids=None) -> pd.DataFrame:
     """The merged catalogue (``tldr_pacs``): one adopted flux per (source, band).
 
     Wraps ``export_merged_catalog.build_merged`` so external-catalogue comparisons
     use the *same* deduplicated, inverse-variance-combined final flux as the
     published product (repeat observations merged). ``classes`` filters
     ``classification_flag`` before grouping (default the {1,3} sample; None keeps
-    all). Adds ``wav_i`` and mJy flux columns; flux columns stay in Jy too.
+    all). ``exclude_obsids`` drops specific observations before grouping for
+    calibration-only diagnostics. Adds ``wav_i`` and mJy flux columns; flux
+    columns stay in Jy too.
     """
     from export_merged_catalog import build_merged, Tol  # local import (heavy deps)
     with sqlite3.connect(f"file:{db}?mode=ro", uri=True) as con:
         merged, _ = build_merged(con, Tol(),
-                                 classes=tuple(classes) if classes else None)
+                                 classes=tuple(classes) if classes else None,
+                                 exclude_obsids=exclude_obsids)
     df = pd.DataFrame(merged)
     df["wav_i"] = df["wav"].round().astype(int)
     df["final_flux_mJy"] = pd.to_numeric(df["final_flux"], errors="coerce") * 1e3

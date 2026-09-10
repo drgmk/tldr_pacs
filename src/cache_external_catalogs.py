@@ -16,7 +16,7 @@ import numpy as np
 from astropy import units as u
 from astropy.coordinates import SkyCoord
 
-from db_access import DEFAULT_DB, HerschelDB
+from db_access import DEFAULT_DB, PSF_RESULTS_TABLE, HerschelDB
 
 
 CATALOG_ALIASES = {
@@ -433,6 +433,37 @@ def chunks(items: list, size: int):
         yield items[start:start + size]
 
 
+def sync_psf_source_simbad_after_cache(db: HerschelDB,
+                                       args: argparse.Namespace,
+                                       positions: list[tuple[int, float, float, float]] | None
+                                       ) -> None:
+    """Refresh fitted-source Simbad matches from the now-cached sources."""
+    if args.no_sync_psf_source_simbad:
+        return
+    if positions is not None and getattr(args, 'ra_dec', None) is not None:
+        return
+    obsids = None
+    if positions is not None:
+        obsids = sorted({int(obsid) for obsid, _, _, _ in positions
+                         if int(obsid) > 0})
+    counts = db.sync_psf_source_simbad(
+        table=args.results_table,
+        obsids=obsids,
+        refresh_blank=True,
+        overwrite=args.overwrite_psf_source_simbad,
+        remove_stale=False,
+    )
+    print(
+        'psf_source_simbad sync: '
+        f"{counts['simbad_inserted']} inserted, "
+        f"{counts['simbad_refreshed']} blank/automatic row(s) refreshed, "
+        f"{counts['classification_inserted']} classification row(s) inserted "
+        f"from {counts['sources']} fitted source(s) in "
+        f"{counts['obsids']} ObsID(s)",
+        flush=True,
+    )
+
+
 def main() -> None:
     from astroquery.simbad import conf as simbad_conf
 
@@ -446,6 +477,10 @@ def main() -> None:
                         help='Query the AllFits ra_nom/dec_nom position for one or more ObsIDs')
     target.add_argument('--ra-dec', nargs=2, type=float, metavar=('RA', 'DEC'),
                         help='Query an explicit ICRS sky position in degrees')
+    target.add_argument('--sync-only', action='store_true',
+                        help='Do not query catalogues; only sync current fitted '
+                             'sources into psf_source_simbad from the existing '
+                             'simbad_sources cache')
     parser.add_argument('--db', type=Path, default=DEFAULT_DB)
     parser.add_argument('--radius-arcsec', type=float, default=90.0,
                         help='Fixed cone radius (ignored per-field when --footprint is set)')
@@ -455,6 +490,16 @@ def main() -> None:
     parser.add_argument('--footprint-pad', type=float, default=30.0,
                         help='Extra arcsec added to each footprint radius (default: 30)')
     parser.add_argument('--catalogs', default='tycho2,simbad')
+    parser.add_argument('--results-table', default=PSF_RESULTS_TABLE,
+                        help='Fit result table/view used to populate '
+                             'psf_source_simbad (default: psffitting_python)')
+    parser.add_argument('--no-sync-psf-source-simbad', action='store_true',
+                        help='Only cache external catalogue rows; do not add or '
+                             'refresh fitted-source rows in psf_source_simbad')
+    parser.add_argument('--overwrite-psf-source-simbad', action='store_true',
+                        help='Overwrite existing psf_source_simbad matches. '
+                             'Default only inserts missing rows and refreshes '
+                             'blank automatic rows.')
     parser.add_argument('--limit', type=int, default=None,
                         help='Limit number of positions queried')
     parser.add_argument('--row-limit', type=int, default=None,
@@ -474,6 +519,10 @@ def main() -> None:
     catalogs = normalize_catalogs(args.catalogs)
     with HerschelDB(args.db) as db:
         db.ensure_external_catalog_tables()
+        if args.sync_only:
+            sync_psf_source_simbad_after_cache(db, args, None)
+            return
+
         def with_radius(triples):
             return [(o, ra, dec, float(args.radius_arcsec)) for o, ra, dec in triples]
 
@@ -514,6 +563,7 @@ def main() -> None:
                         print(f'  {catalog}: {msg}', flush=True)
                     except Exception as exc:
                         print(f'  {catalog}: ERROR {exc}', flush=True)
+            sync_psf_source_simbad_after_cache(db, args, positions)
             return
 
         tasks = []
@@ -601,6 +651,7 @@ def main() -> None:
                         now, 'error', None, str(exc))
                     print(f'[{done}/{len(tasks)}] ObsID {obsid} '
                           f'{catalog}: ERROR {exc}', flush=True)
+        sync_psf_source_simbad_after_cache(db, args, positions)
 
 
 if __name__ == '__main__':
