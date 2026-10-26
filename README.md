@@ -23,6 +23,7 @@ tldr_pacs/
 ├── notebooks/                    analysis/paper notebooks; each writes paper/figures/*.
 │                                 [made: python src/run_notebooks.py notebooks/*.ipynb]
 ├── tests/                        pytest suite  [made: python -m pytest tests/]
+├── web/                          static catalogue/product publisher; see web/README.md
 ├── data/                         STATIC INPUTS (not generated)
 │   ├── EEF_{blu,grn,red}_20.txt  [INPUT] PACS encircled-energy curves (PICC-ME-TN-033 v2.0)
 │   └── programs.txt              [INPUT] Herschel programme list
@@ -149,6 +150,27 @@ queries against the `ident` table. This means names such as HD, HIP, Gaia, 2MASS
 WISE, TIC, and other Simbad cross-identifiers can be joined back to the TLDR PACS
 source. Use `--tap never` only for offline testing; the local `simbad_sources`
 cache is sparse for aliases and gives a much less complete lookup.
+
+### Web publication
+
+`web/build.py` generates a stand-alone static catalogue browser and versioned
+`manifest.json` from the three exported CSVs and a configurable pipeline-product
+root. It creates canonical OBSID pages (preserving all fitted sources), merged
+source pages, SIMBAD-alias search and multi-OBSID diagnostic collections. Only
+explicitly allow-listed diagnostics, FITS and fit logs are copied; fitstate
+pickles are never published. The science DB and pipeline products are unchanged.
+
+```bash
+python web/build.py \
+  --product-root /path/to/tldr_pacs_jsmap_annulus_dc \
+  --output web/build/release-1 --base-url /herschel/
+python -m pytest web/test_publication.py
+```
+
+The output must be a new directory. It can be copied to Apache or opened locally
+at `index.html`. The [web documentation](web/README.md) describes preview options,
+stable URL patterns, checksums, the manifest v1 downstream contract, flux/error
+and quality-flag semantics, and deployment. No hosted service is required.
 
 ### Rebuild order (from `herscheldb.sqlite`)
 
