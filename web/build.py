@@ -44,7 +44,7 @@ def page(title, body, *, depth=0, canonical=None, base_url="", script="", data=N
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)} | TLDR PACS</title><link rel="stylesheet" href="{prefix}style.css">{canonical_tag}
 </head><body data-view="{esc(script)}"><header><a class="brand" href="{prefix}index.html">TLDR PACS</a>
-<nav>{link(prefix + 'index.html', 'Catalogue')}{link(prefix + 'collection.html', 'Observations')}{link(prefix + 'manifest.json', 'Manifest')}</nav></header>
+<nav>{link('/', 'Home')}{link(prefix + 'index.html', 'Catalogue')}{link(prefix + 'collection.html', 'Observations')}{link(prefix + 'manifest.json', 'Manifest')}</nav></header>
 <main><h1>{esc(title)}</h1>{body}</main>{payload}{scripts}</body></html>'''
 
 

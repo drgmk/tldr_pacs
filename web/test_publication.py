@@ -79,6 +79,7 @@ def test_optional_files_and_build(inputs, tmp_path):
     assert sorted(p.name for p in (output / "products/1342223848").iterdir()) == [
         "1342223848-70um.fits", "1342223848-psffit.pdf"]
     assert b"NEVER PUBLISH" not in (output / "collection.html").read_bytes()
+    assert '<a href="/">Home</a>' in (output / "index.html").read_text()
     with pytest.raises(ValueError, match="already exists"):
         build_site(*inputs, output, previews="none")
 
@@ -329,7 +330,7 @@ def test_local_links_resolve(inputs, tmp_path):
         parser.feed(page.read_text())
         for url in parser.links:
             parts = urlsplit(url)
-            if not parts.scheme and parts.path:
+            if not parts.scheme and parts.path and not parts.path.startswith("/"):
                 assert (page.parent / unquote(parts.path)).is_file(), (page, url)
 
 
