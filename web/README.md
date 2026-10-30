@@ -169,7 +169,7 @@ The publication **does not change** the science exporters' choices:
   Merged errors also contain weighted repeat scatter in quadrature. See
   `src/psf_calibration.py:adopted_source_flux` and
   `src/export_merged_catalog.py:combine_flux`.
-- **Absolute PACS calibration uncertainty is not included**: SDF or another
+- **Absolute PACS calibration uncertainty is not included**: `sdf` or another
   spectral-fit consumer must supply it separately, under its chosen calibration
   and inter-band correlation policy. This publisher does not prescribe a new
   calibration percentage or colour correction.
@@ -211,7 +211,7 @@ There is no request-time filesystem lookup. Search/collection selection use
 JavaScript, but individual source/observation pages require none. Collections
 contain pre-generated diagnostic HTML, so full publications can produce a large
 collection page. Pagination/lazy per-observation loading could be a later
-optimisation if the catalogue grows. No hosted deployment or SDB changes are
+optimisation if the catalogue grows. No hosted deployment or `sdb` changes are
 performed by this CLI.
 
 ## Checks
